@@ -460,7 +460,7 @@ function readConfirmOptions(): WorkspacePackageImportConfirmOptions {
 }
 
 describe("WorkspaceImportScreen package import", () => {
-  it("links to each dedicated form in brand, then Nibomo and spreadsheet order", async () => {
+  it("links to each dedicated form in brand, then xcarbon and spreadsheet order", async () => {
     await renderScreen(<LibraryImportScreen />);
 
     const rows = Array.from(getContainer().querySelectorAll(
@@ -1179,7 +1179,7 @@ describe("WorkspaceImportScreen package import", () => {
     ));
 
     expect(requireElement("[data-testid='workspace-import-error']", HTMLParagraphElement).textContent).toContain(
-      "This file is not a valid flashcards.zip. Choose a package exported from Nibomo.",
+      "This file is not a valid flashcards.zip. Choose a package exported from xcarbon.",
     );
     expect(getContainer().querySelector("[data-testid='workspace-package-import-preview']")).toBeNull();
     expect(document.body.querySelector("[data-testid='app-error-dialog']")).toBeNull();

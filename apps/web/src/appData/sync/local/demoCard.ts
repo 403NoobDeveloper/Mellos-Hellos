@@ -16,7 +16,7 @@ import {
 
 const demoCardTag = "demo";
 
-const demoCardAppName = "**Nibomo**";
+const demoCardAppName = "**xcarbon**";
 
 function asInlineCode(label: string): string {
   return `\`${label}\``;

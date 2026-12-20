@@ -11,7 +11,7 @@ import {
 export class AppleRelayDeliveryDisabledError extends Error {
   readonly code = "APPLE_RELAY_DELIVERY_DISABLED";
   constructor() {
-    super("Enable email forwarding for Nibomo in your Apple Account settings before requesting a code.");
+    super("Enable email forwarding for xcarbon in your Apple Account settings before requesting a code.");
     this.name = "AppleRelayDeliveryDisabledError";
   }
 }

@@ -14,7 +14,7 @@ export function StandaloneMessagePage({ locale, ...mainProps }: Props): ReactEle
   return (
     <div className="standalone-message-page">
       <a className="topbar-brand" href={getPublicSiteHomeUrl(locale)} rel="noreferrer" target="_blank">
-        Nibomo
+        xcarbon
       </a>
       <main {...mainProps} />
     </div>

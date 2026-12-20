@@ -68,7 +68,7 @@ export function renderBrowserDocument(
       ${browserHintControlsStyles}
       [hidden] { display: none !important; }
     </style></head><body>
-    <a class="brand" href="${publicSiteHomeUrl(locale)}" rel="noreferrer" target="_blank">Nibomo</a>
+    <a class="brand" href="${publicSiteHomeUrl(locale)}" rel="noreferrer" target="_blank">xcarbon</a>
     <main><article>${body}</article></main>
     <script nonce="${nonce}">${script}</script></body></html>`;
 }

@@ -1032,8 +1032,8 @@ export function AppShell(): ReactElement {
             <div className="topbar-brand-block">
               <div className="topbar-brand-row">
                 <a className="topbar-brand" href={getPublicSiteHomeUrl(locale)} rel="noreferrer" target="_blank">
-                  <span className="brand-full">Nibomo</span>
-                  <span className="brand-short">Nibomo</span>
+                  <span className="brand-full">xcarbon</span>
+                  <span className="brand-short">xcarbon</span>
                 </a>
                 <HeaderStoreButtons />
                 {isSyncing ? <span className="topbar-sync-status">{t("app.syncing")}</span> : null}

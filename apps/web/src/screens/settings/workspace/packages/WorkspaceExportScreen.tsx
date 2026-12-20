@@ -52,7 +52,7 @@ type TriggerBlobDownloadParams = Readonly<{
 }>;
 
 const workspacePackageGeneratedImportTagPrefix = "import:";
-const defaultAnkiDeckName = "Nibomo Export";
+const defaultAnkiDeckName = "xcarbon Export";
 const emptyPackageMetadata: WorkspacePackageExportMetadataInput = {
   label: null,
   author: null,

@@ -4,7 +4,7 @@ export function MessagePage(props: Readonly<{ children: ReactNode }>): JSX.Eleme
   return (
     <main className="shell centered-shell">
       <a className="state-brand" href="https://nibomo.com/" rel="noreferrer" target="_blank">
-        Nibomo
+        xcarbon
       </a>
       <section className="state-panel">{props.children}</section>
     </main>

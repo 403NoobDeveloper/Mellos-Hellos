@@ -31,8 +31,8 @@ export async function sendLocalSignInCode(email: string, code: string): Promise<
       await getTransporter().sendMail({
         from: smtpFrom,
         to: email,
-        subject: `Your Nibomo sign-in code: ${code}`,
-        text: `Your Nibomo sign-in code is ${code}\n\nIt expires in 3 minutes. If you did not request it, ignore this email.\n`,
+        subject: `Your xcarbon sign-in code: ${code}`,
+        text: `Your xcarbon sign-in code is ${code}\n\nIt expires in 3 minutes. If you did not request it, ignore this email.\n`,
       });
       return;
     } catch (error) {

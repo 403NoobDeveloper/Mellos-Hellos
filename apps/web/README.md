@@ -22,7 +22,7 @@ has none, to its only workspace when it has one, and to the workspace or new one
 has several. Keep this browser’s site data until conversion finishes: guest access depends
 on its essential cookie, and clearing all site data can lose that access. An unverified guest cache
 opens read-only until its original session can be verified. Stripe purchases require sign-in.
-Nibomo-funded chat, dictation and images follow the [browser trial policy](../../docs/premium-offer.md#browser-guest-ai-trial).
+xcarbon-funded chat, dictation and images follow the [browser trial policy](../../docs/premium-offer.md#browser-guest-ai-trial).
 AI refusals invite sign-in inside the conversation and preserve the draft; each feature has an independent
 server allowance. Guest key entry is deferred until sign-in;
 an already saved key remains available. Funded guest dictation stops at the smaller of 120 seconds

@@ -209,7 +209,7 @@ export function createAgentSendCodeApp(dependencies: AgentSendCodeDependencies):
         if (error instanceof AppleRelayDeliveryDisabledError) {
           return c.json(createAgentErrorEnvelope(
             c.req.url, error.code, error.message,
-            "Ask the user to enable email forwarding for Nibomo in Apple Account settings, then start a new send-code request.",
+            "Ask the user to enable email forwarding for xcarbon in Apple Account settings, then start a new send-code request.",
           ), 409);
         }
         if (isCognitoInvalidEmailError(error)) {
