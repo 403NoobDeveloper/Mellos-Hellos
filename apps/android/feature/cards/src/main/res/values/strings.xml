@@ -12,7 +12,7 @@
     <string name="library_deck_catalog_summary">Free ready-made decks to study.</string>
     <string name="library_import_title">Import</string>
     <string name="library_import_sources_summary">Quizlet, Anki, other apps, your files</string>
-    <string name="library_import_nibomo_title">Import from Nibomo</string>
+    <string name="library_import_nibomo_title">Import from xcarbon</string>
     <string name="library_import_other_apps_section_title">From another app</string>
     <string name="library_import_your_files_section_title">Your files</string>
     <string name="library_import_brand_title">Import from %1$s</string>
@@ -56,7 +56,7 @@
     <string name="library_transfer_section_title">Transfer</string>
     <string name="library_export_title">Export</string>
     <string name="library_export_summary">Save cards to a file.</string>
-    <string name="library_export_nibomo_title">Export as a Nibomo package (.zip)</string>
+    <string name="library_export_nibomo_title">Export as a xcarbon package (.zip)</string>
     <string name="library_export_anki_title">Export as an Anki deck (.apkg)</string>
     <string name="catalog_back_content_description">Back</string>
     <string name="catalog_search_placeholder">Search decks</string>

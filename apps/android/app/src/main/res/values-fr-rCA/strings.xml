@@ -1,6 +1,6 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="startup_error_message">Nibomo n’a pas pu terminer le démarrage. Réessayez ou affichez les détails techniques si le soutien vous les demande.</string>
-    <string name="technical_error_dialog_default_message">Une erreur technique est survenue. Vous pouvez continuer à utiliser Nibomo. Le soutien pourrait vous demander les détails ci-dessous.</string>
+    <string name="startup_error_message">xcarbon n’a pas pu terminer le démarrage. Réessayez ou affichez les détails techniques si le soutien vous les demande.</string>
+    <string name="technical_error_dialog_default_message">Une erreur technique est survenue. Vous pouvez continuer à utiliser xcarbon. Le soutien pourrait vous demander les détails ci-dessous.</string>
     <string name="guest_sign_in_after_review_prompt_body">Connectez-vous par courriel pour conserver ces cartes et votre progression dans les révisions.</string>
     <!-- Second paragraph on the back of the onboarding demo flashcard. -->
     <string name="demo_card_back_2">Proposez un sujet dans le clavardage avec l’IA intégrée. L’IA créera un ensemble de cartes pour vous.</string>
@@ -21,7 +21,7 @@
     <string name="premium_styles_active">Achat vérifié. Vous avez maintenant accès à tous les styles à vie.</string>
     <string name="premium_no_purchases_to_restore">Aucun achat trouvé pour ce compte Google Play.</string>
     <string name="premium_purchase_offer_changed">L’offre a changé. Rechargez-la pour vérifier le prix avant d’acheter.</string>
-    <string name="premium_purchase_account_changed">Vous avez changé de compte Nibomo. Revenez au compte d’origine ou restaurez votre achat dans ce compte.</string>
+    <string name="premium_purchase_account_changed">Vous avez changé de compte xcarbon. Revenez au compte d’origine ou restaurez votre achat dans ce compte.</string>
     <string name="premium_purchase_access_missing">Ce compte ne vous donne pas accès à votre achat. Vérifiez l’achat dans Google Play ou restaurez-le ici.</string>
     <string name="premium_purchase_access_unknown">Vérifiez vos droits d’accès avant d’acheter. Vous pouvez quand même restaurer vos achats.</string>
 </resources>

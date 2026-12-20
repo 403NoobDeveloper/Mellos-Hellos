@@ -12,7 +12,7 @@
     <string name="library_deck_catalog_summary">Baralhos gratuitos prontos a estudar.</string>
     <string name="library_import_title">Importar</string>
     <string name="library_import_sources_summary">Quizlet, Anki, outras aplicações, os seus ficheiros</string>
-    <string name="library_import_nibomo_title">Importar do Nibomo</string>
+    <string name="library_import_nibomo_title">Importar do xcarbon</string>
     <string name="library_import_other_apps_section_title">De outra aplicação</string>
     <string name="library_import_your_files_section_title">Os seus ficheiros</string>
     <string name="library_import_brand_title">Importar de %1$s</string>
@@ -57,7 +57,7 @@
     <string name="library_transfer_section_title">Transferência</string>
     <string name="library_export_title">Exportar</string>
     <string name="library_export_summary">Guarde os cartões num ficheiro.</string>
-    <string name="library_export_nibomo_title">Pacote Nibomo (.zip)</string>
+    <string name="library_export_nibomo_title">Pacote xcarbon (.zip)</string>
     <string name="library_export_anki_title">Baralho Anki (.apkg)</string>
     <string name="catalog_back_content_description">Voltar</string>
     <string name="catalog_search_placeholder">Pesquisar baralhos</string>

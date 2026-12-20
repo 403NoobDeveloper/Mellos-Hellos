@@ -1,20 +1,20 @@
 <resources>
-    <string name="app_name">Nibomo 學習卡</string>
+    <string name="app_name">xcarbon 學習卡</string>
     <string name="wear_retry">重試</string>
-    <string name="wear_session_open_phone_app">在手機上開啟 Nibomo</string>
+    <string name="wear_session_open_phone_app">在手機上開啟 xcarbon</string>
     <string name="wear_session_not_connected_message">請在手機上登入，然後輕觸「重試」。</string>
     <string name="wear_session_connect_android_phone">連接 Android 手機</string>
     <string name="wear_session_connect_android_phone_message">請確認手錶已配對並連線，然後輕觸「重試」。</string>
-    <string name="wear_session_setup_phone_app">在手機上設定 Nibomo</string>
-    <string name="wear_session_install_phone_app_message">請在 Google Play 安裝或更新 Nibomo，登入後輕觸「重試」。</string>
-    <string name="wear_session_check_phone_message">請確認手機已連線。視需要安裝或更新 Nibomo，登入後輕觸「重試」。</string>
+    <string name="wear_session_setup_phone_app">在手機上設定 xcarbon</string>
+    <string name="wear_session_install_phone_app_message">請在 Google Play 安裝或更新 xcarbon，登入後輕觸「重試」。</string>
+    <string name="wear_session_check_phone_message">請確認手機已連線。視需要安裝或更新 xcarbon，登入後輕觸「重試」。</string>
     <string name="wear_session_open_play_store">開啟 Google Play</string>
-    <string name="wear_session_play_store_requested_message">請在手機的 Google Play 完成安裝或更新，登入 Nibomo 後輕觸「重試」。</string>
+    <string name="wear_session_play_store_requested_message">請在手機的 Google Play 完成安裝或更新，登入 xcarbon 後輕觸「重試」。</string>
     <string name="wear_session_play_store_failed">無法開啟 Google Play</string>
-    <string name="wear_session_play_store_failed_message">請在手機的 Google Play 搜尋 Nibomo Flashcards，登入後輕觸「重試」。</string>
+    <string name="wear_session_play_store_failed_message">請在手機的 Google Play 搜尋 xcarbon，登入後輕觸「重試」。</string>
     <string name="wear_session_connecting">正在連線至手機…</string>
     <string name="wear_session_syncing">正在同步卡片…</string>
-    <string name="wear_session_update_required">在手機和手錶上更新 Nibomo</string>
+    <string name="wear_session_update_required">在手機和手錶上更新 xcarbon</string>
     <plurals name="wear_session_switch_blocked_title">
         <item quantity="other">%d 筆評分暫時無法同步</item>
     </plurals>

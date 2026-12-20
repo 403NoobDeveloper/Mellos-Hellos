@@ -162,14 +162,14 @@
         <item quantity="other">Restam %d mensagens de IA este mês</item>
     </plurals>
     <string name="ai_alert_microphone_title">É necessário acesso ao microfone</string>
-    <string name="ai_alert_microphone_message">O Nibomo não tem acesso ao microfone. Abra as Definições para o permitir.</string>
+    <string name="ai_alert_microphone_message">O xcarbon não tem acesso ao microfone. Abra as Definições para o permitir.</string>
     <string name="ai_alert_error_title">Erro</string>
     <string name="ai_alert_camera_title">É necessário acesso à câmara</string>
     <string name="ai_alert_photos_title">É necessário acesso às fotografias</string>
     <string name="ai_alert_files_title">É necessário acesso aos ficheiros</string>
-    <string name="ai_alert_camera_message">O Nibomo não tem acesso à câmara. Abra as Definições para o permitir.</string>
-    <string name="ai_alert_photos_message">O Nibomo não tem acesso às fotografias. Abra as Definições para o permitir.</string>
-    <string name="ai_alert_files_message">O Nibomo não tem acesso aos ficheiros. Abra as Definições para o permitir.</string>
+    <string name="ai_alert_camera_message">O xcarbon não tem acesso à câmara. Abra as Definições para o permitir.</string>
+    <string name="ai_alert_photos_message">O xcarbon não tem acesso às fotografias. Abra as Definições para o permitir.</string>
+    <string name="ai_alert_files_message">O xcarbon não tem acesso aos ficheiros. Abra as Definições para o permitir.</string>
     <string name="ai_dictation_requesting_permission">A pedir acesso ao microfone…</string>
     <string name="ai_dictation_recording">A gravar áudio…</string>
     <string name="ai_dictation_transcribing">A transcrever áudio…</string>

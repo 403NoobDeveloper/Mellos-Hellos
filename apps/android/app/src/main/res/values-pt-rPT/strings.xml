@@ -1,15 +1,15 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Nibomo Flashcards</string>
+    <string name="app_name">xcarbon</string>
     <string name="top_level_review">Rever</string>
     <string name="top_level_ai">IA</string>
     <string name="top_level_progress">Progresso</string>
     <string name="top_level_library">Biblioteca</string>
     <string name="top_level_settings">Definições</string>
     <string name="startup_error_title">Falha no arranque</string>
-    <string name="startup_error_message">O Nibomo não conseguiu concluir o arranque. Tente novamente ou abra os detalhes técnicos se o apoio os pedir.</string>
+    <string name="startup_error_message">O xcarbon não conseguiu concluir o arranque. Tente novamente ou abra os detalhes técnicos se o apoio os pedir.</string>
     <string name="startup_error_retry">Tentar novamente</string>
     <string name="technical_error_dialog_default_title">Ocorreu um erro</string>
-    <string name="technical_error_dialog_default_message">Ocorreu um erro técnico. Pode continuar a usar o Nibomo. A equipa de apoio poderá pedir-lhe os detalhes abaixo.</string>
+    <string name="technical_error_dialog_default_message">Ocorreu um erro técnico. Pode continuar a usar o xcarbon. A equipa de apoio poderá pedir-lhe os detalhes abaixo.</string>
     <string name="technical_error_dialog_show_details">Mostrar detalhes técnicos</string>
     <string name="technical_error_dialog_hide_details">Ocultar detalhes técnicos</string>
     <string name="technical_error_dialog_close">Fechar</string>
@@ -22,8 +22,8 @@
     <string name="guest_sign_in_after_review_prompt_body">Inicie sessão com o seu e-mail para conservar estes cartões e o seu progresso nas revisões.</string>
     <string name="guest_sign_in_after_review_prompt_sign_in">Iniciar sessão</string>
     <string name="guest_sign_in_after_review_prompt_later">Mais tarde</string>
-    <string name="feedback_prompt_title">Tem uma ideia para o Nibomo?</string>
-    <string name="feedback_prompt_body">Diga-nos o que melhoraria a aplicação. O criador do Nibomo, %1$s, lê pessoalmente todas as mensagens.</string>
+    <string name="feedback_prompt_title">Tem uma ideia para o xcarbon?</string>
+    <string name="feedback_prompt_body">Diga-nos o que melhoraria a aplicação. O criador do xcarbon, %1$s, lê pessoalmente todas as mensagens.</string>
     <string name="feedback_prompt_message_label">Escreva aqui a sua ideia</string>
     <string name="feedback_prompt_send">Enviar</string>
     <string name="feedback_prompt_cancel">Cancelar</string>
@@ -40,7 +40,7 @@
     <string name="demo_card_front">Qual é a melhor aplicação para estudar?</string>
     <!-- First paragraph on the back of the onboarding demo flashcard. The placeholder is the product name. -->
     <string name="demo_card_back_1">
-        <xliff:g id="app_name" example="Nibomo">%1$s</xliff:g> — a aplicação que está a ver agora. Aqui tudo funciona com cartões de estudo: a pergunta está na frente e a resposta no verso.</string>
+        <xliff:g id="app_name" example="xcarbon">%1$s</xliff:g> — a aplicação que está a ver agora. Aqui tudo funciona com cartões de estudo: a pergunta está na frente e a resposta no verso.</string>
     <!-- Second paragraph on the back of the onboarding demo flashcard. -->
     <string name="demo_card_back_2">Sugira um tema na conversa com a IA integrada. A IA cria um conjunto de cartões para si.</string>
     <!-- Third paragraph on the back of the onboarding demo flashcard. The placeholder is the review rating button label. -->
@@ -187,7 +187,7 @@
     <string name="premium_styles_active">Compra verificada. Tem agora acesso vitalício a todos os estilos.</string>
     <string name="premium_no_purchases_to_restore">Não foram encontradas compras nesta conta do Google Play.</string>
     <string name="premium_purchase_offer_changed">A oferta mudou. Volte a carregá-la para confirmar o preço antes de comprar.</string>
-    <string name="premium_purchase_account_changed">Mudou de conta Nibomo. Volte à conta original ou restaure a compra nesta conta.</string>
+    <string name="premium_purchase_account_changed">Mudou de conta xcarbon. Volte à conta original ou restaure a compra nesta conta.</string>
     <string name="premium_purchase_access_missing">Esta conta não tem acesso ao que comprou. Verifique a compra no Google Play ou restaure-a aqui.</string>
     <string name="premium_purchase_access_unknown">Antes de comprar, confirme a que funcionalidades tem acesso. Pode continuar a restaurar compras.</string>
     <string name="premium_benefit_accent_color">Qualquer cor de destaque</string>
@@ -209,7 +209,7 @@
     <string name="premium_billing_verifying">A verificar a compra e a sincronizar o plano…</string>
     <string name="premium_billing_complete">A compra foi confirmada. O Premium está ativo nesta conta.</string>
     <string name="premium_store_unavailable">Não foi possível carregar os dados de pagamento do Google Play. Verifique a ligação e a conta do Google Play e tente novamente.</string>
-    <string name="premium_verification_failed">Não foi possível verificar a compra com o Nibomo. Verifique a ligação e tente verificar a compra novamente. Não precisa de a repetir.</string>
+    <string name="premium_verification_failed">Não foi possível verificar a compra com o xcarbon. Verifique a ligação e tente verificar a compra novamente. Não precisa de a repetir.</string>
     <string name="premium_entitlement_refresh_failed">Não foi possível verificar o plano atual. Verifique a ligação e tente novamente.</string>
     <string name="premium_retry_plan">Verificar o plano atual</string>
     <string name="premium_purchase_preparation_failed">Não foi possível preparar a compra. Verifique a conta, a ligação e o espaço de armazenamento disponível e tente novamente. O ecrã de pagamento do Google Play ainda não abriu.</string>

@@ -17,7 +17,7 @@
     <string name="premium_styles_active">Purchase verified. You now have lifetime access to all styles.</string>
     <string name="premium_no_purchases_to_restore">No purchases were found for this Google Play account.</string>
     <string name="premium_purchase_offer_changed">The offer changed. Reload it to check the price before buying.</string>
-    <string name="premium_purchase_account_changed">Your Nibomo account changed. Switch back to the original account or restore your purchase on this one.</string>
+    <string name="premium_purchase_account_changed">Your xcarbon account changed. Switch back to the original account or restore your purchase on this one.</string>
     <string name="premium_purchase_access_missing">This account doesn’t have access to your purchase. Check the purchase in Google Play or restore it here.</string>
     <string name="premium_purchase_access_unknown">Check your current access before buying. You can still restore purchases.</string>
 </resources>

@@ -44,8 +44,8 @@
     <string name="settings_share_app_summary">iOS, Android ଓ ୱେବ୍ ଆପ୍‌ର ଲିଙ୍କ୍ ପଠାନ୍ତୁ</string>
     <string name="settings_review_in_google_play_title">Google Playରେ ମତାମତ ଦିଅନ୍ତୁ</string>
     <string name="settings_share_private_feedback_title">ବ୍ୟକ୍ତିଗତ ଭାବେ ମତାମତ ଦିଅନ୍ତୁ</string>
-    <string name="settings_share_app_chooser_title">Nibomo ସେୟାର୍ କରନ୍ତୁ</string>
-    <string name="settings_share_app_text">Nibomo ସହ ପଢ଼ନ୍ତୁ। ଆପଣଙ୍କ କାର୍ଡ iOS, Android ଓ ୱେବ୍‌ରେ ଉପଲବ୍ଧ ରହେ।</string>
+    <string name="settings_share_app_chooser_title">xcarbon ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="settings_share_app_text">xcarbon ସହ ପଢ଼ନ୍ତୁ। ଆପଣଙ୍କ କାର୍ଡ iOS, Android ଓ ୱେବ୍‌ରେ ଉପଲବ୍ଧ ରହେ।</string>
     <string name="settings_root_test_title">ପରୀକ୍ଷଣ</string>
     <string name="settings_root_test_summary">୩ଟି ବିକଳ୍ପ</string>
     <string name="settings_review_reminders_title">ନୋଟିଫିକେସନ୍</string>
@@ -131,10 +131,10 @@
     <string name="settings_subscription_manage_body">Google Play ଖୋଲିବ। ସେଠାରେ ଆପଣ ସବ୍‌ସ୍କ୍ରିପ୍ସନ୍ ବଦଳାଇ ବା ବାତିଲ କରିପାରିବେ।</string>
     <string name="settings_language_title">ଭାଷା</string>
     <string name="settings_language_summary">Android ସିଷ୍ଟମ୍ ଓ ପ୍ରତି ଆପ୍‌ର ଭାଷା ସେଟିଂସ୍</string>
-    <string name="settings_language_body">ଏହା Nibomo ପାଇଁ Androidର ଭାଷା ସେଟିଂସ୍ ଖୋଲିବ। ଏହି ଡିଭାଇସ୍‌ର ସବୁ ଆପ୍ ପାଇଁ ଭାଷା ବଦଳାଇବାକୁ Android ସେଟିଂସ୍ &gt; ସିଷ୍ଟମ୍ &gt; ଭାଷା ଖୋଲନ୍ତୁ।</string>
+    <string name="settings_language_body">ଏହା xcarbon ପାଇଁ Androidର ଭାଷା ସେଟିଂସ୍ ଖୋଲିବ। ଏହି ଡିଭାଇସ୍‌ର ସବୁ ଆପ୍ ପାଇଁ ଭାଷା ବଦଳାଇବାକୁ Android ସେଟିଂସ୍ &gt; ସିଷ୍ଟମ୍ &gt; ଭାଷା ଖୋଲନ୍ତୁ।</string>
     <string name="settings_language_supported_languages_title">ସମର୍ଥିତ ଭାଷା</string>
     <string name="settings_language_open_android_settings">ଆପ୍‌ର ଭାଷା ସେଟିଂସ୍ ଖୋଲନ୍ତୁ</string>
-    <string name="settings_language_device_body">Androidର ଏହି ସଂସ୍କରଣରେ Nibomo ଡିଭାଇସ୍‌ର ଭାଷା ବ୍ୟବହାର କରେ। ତାହା ବଦଳାଇଲେ ଏହି ଡିଭାଇସ୍‌ର ସବୁ ଆପ୍‌ରେ ଲାଗୁ ହେବ।</string>
+    <string name="settings_language_device_body">Androidର ଏହି ସଂସ୍କରଣରେ xcarbon ଡିଭାଇସ୍‌ର ଭାଷା ବ୍ୟବହାର କରେ। ତାହା ବଦଳାଇଲେ ଏହି ଡିଭାଇସ୍‌ର ସବୁ ଆପ୍‌ରେ ଲାଗୁ ହେବ।</string>
     <string name="settings_language_open_device_settings">ଭାଷା ସେଟିଂସ୍ ଖୋଲନ୍ତୁ</string>
     <string name="settings_later_title">ପରେ</string>
     <string name="settings_later_summary">«ପରେ» ଟ୍ୟାପ୍ କଲେ କାର୍ଡ କେତେ ସମୟ ପରେ ପୁଣି ଦେଖାଯିବ ବାଛନ୍ତୁ</string>
@@ -152,7 +152,7 @@
     <string name="settings_device_diagnostics_title">ଡିଭାଇସ୍</string>
     <string name="settings_reset_study_progress_title">ପଢ଼ା ପ୍ରଗତି ରିସେଟ୍ କରନ୍ତୁ</string>
     <string name="settings_delete_current_workspace_title">ଏବେର ୱର୍କସ୍ପେସ୍ ଡିଲିଟ୍ କରନ୍ତୁ</string>
-    <string name="settings_feedback_screen_body">Nibomoକୁ ଆହୁରି ଭଲ କରିବାକୁ ପରାମର୍ଶ, ତ୍ରୁଟି ବିବରଣୀ ବା ଛୋଟ ଟିପ୍ପଣୀ ପଠାନ୍ତୁ।</string>
+    <string name="settings_feedback_screen_body">xcarbonକୁ ଆହୁରି ଭଲ କରିବାକୁ ପରାମର୍ଶ, ତ୍ରୁଟି ବିବରଣୀ ବା ଛୋଟ ଟିପ୍ପଣୀ ପଠାନ୍ତୁ।</string>
     <string name="settings_feedback_open_form_button">ମତାମତ ଫର୍ମ ଖୋଲନ୍ତୁ</string>
     <string name="settings_labeled_value">%1$s: %2$s</string>
     <string name="settings_test_mode_enabled_message">ପରୀକ୍ଷଣ ସଂସ୍କରଣ ଚାଲୁ ହେଲା।</string>
@@ -324,7 +324,7 @@
     <string name="settings_account_status_sync_blocked_body">ପୁଣି ସଂଯୋଗ କରିବାକୁ ଲଗ୍ ଆଉଟ୍ କରି ପୁଣି ସାଇନ୍ ଇନ୍ କରନ୍ତୁ। ଲଗ୍ ଆଉଟ୍ କଲେ ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା ଡାଟା ହଟିଯିବ। ସିଙ୍କ୍ ହୋଇନଥିବା ପରିବର୍ତ୍ତନ ମଧ୍ୟ ହଟିଯିବ।</string>
     <string name="settings_account_status_sign_in_button">ସାଇନ୍ ଇନ୍ କରନ୍ତୁ ବା ଆକାଉଣ୍ଟ ଖୋଲନ୍ତୁ</string>
     <string name="settings_account_status_sync_now_button">ଏବେ ସିଙ୍କ୍ କରନ୍ତୁ</string>
-    <string name="settings_account_status_logout_dialog_title">ଲଗ୍ ଆଉଟ୍ କରି ଏହି ଡିଭାଇସ୍‌ରୁ Nibomo ଡାଟା ଲିଭାଇବେ କି?</string>
+    <string name="settings_account_status_logout_dialog_title">ଲଗ୍ ଆଉଟ୍ କରି ଏହି ଡିଭାଇସ୍‌ରୁ xcarbon ଡାଟା ଲିଭାଇବେ କି?</string>
     <string name="settings_account_status_logout_dialog_body">ଲଗ୍ ଆଉଟ୍ କଲେ ଏହି ଡିଭାଇସ୍‌ରୁ ୱର୍କସ୍ପେସ୍ ଓ କାର୍ଡ ହଟିଯିବ। ସିଙ୍କ୍ ହୋଇଥିବା ଡାଟା କ୍ଲାଉଡ୍‌ରେ ରହିବ। ସିଙ୍କ୍ ହୋଇନଥିବା ପରିବର୍ତ୍ତନ ହଜିଯାଇପାରେ।</string>
     <string name="settings_account_status_logout_failed">ଲଗ୍ ଆଉଟ୍ ହୋଇପାରିଲା ନାହିଁ।</string>
     <string name="settings_account_status_sync_failed">କ୍ଲାଉଡ୍ ସିଙ୍କ୍ ବିଫଳ ହେଲା।</string>
@@ -415,7 +415,7 @@
     <string name="settings_notifications_permission_guidance_request">ପଢ଼ା ସ୍ମରଣ ପାଇବାକୁ Android ନୋଟିଫିକେସନ୍ ଅନୁମତି ଦିଅନ୍ତୁ।</string>
     <string name="settings_notifications_permission_guidance_blocked">Android ପଢ଼ା ସ୍ମରଣ ଅଟକାଉଛି। ପୁଣି ଅନୁମତି ଦେବାକୁ ଆପ୍ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
     <string name="settings_notifications_strict_reminders_title">ଅଭ୍ୟାସ ଧାରା ପାଇଁ ସ୍ମରଣ</string>
-    <string name="settings_notifications_strict_reminders_body">ଆଜି ଅଭ୍ୟାସ କରିନଥିଲେ Nibomo ମଧ୍ୟରାତ୍ରିର ୪, ୩ ଓ ୨ ଘଣ୍ଟା ଆଗରୁ ମନେ ପକାଇବ। ଏହାଦ୍ୱାରା ଆପଣ ଅଭ୍ୟାସ ଧାରା ବଜାୟ ରଖିପାରିବେ।</string>
+    <string name="settings_notifications_strict_reminders_body">ଆଜି ଅଭ୍ୟାସ କରିନଥିଲେ xcarbon ମଧ୍ୟରାତ୍ରିର ୪, ୩ ଓ ୨ ଘଣ୍ଟା ଆଗରୁ ମନେ ପକାଇବ। ଏହାଦ୍ୱାରା ଆପଣ ଅଭ୍ୟାସ ଧାରା ବଜାୟ ରଖିପାରିବେ।</string>
     <string name="settings_notifications_reminders_title">ନୋଟିଫିକେସନ୍ ଚାଲୁ କରନ୍ତୁ</string>
     <string name="settings_notifications_reminders_body">ସବୁ ପଢ଼ା ନୋଟିଫିକେସନ୍ ଚାଲୁ ବା ବନ୍ଦ କରନ୍ତୁ।</string>
     <string name="settings_notifications_show_app_icon_badge_title">ଆପ୍ ଆଇକନ୍‌ରେ ବ୍ୟାଜ୍ ଦେଖାନ୍ତୁ</string>
@@ -543,7 +543,7 @@
     <string name="settings_scheduler_steps_invalid_empty">«%1$s» ଖାଲି ରଖନ୍ତୁ ନାହିଁ।</string>
     <string name="settings_scheduler_steps_invalid_positive">«%1$s»ରେ ଧନାତ୍ମକ ପୂର୍ଣ୍ଣ ସଂଖ୍ୟା ଦିଅନ୍ତୁ।</string>
 
-    <string name="settings_export_title">Nibomo ପ୍ୟାକେଜ୍ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="settings_export_title">xcarbon ପ୍ୟାକେଜ୍ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ</string>
     <string name="settings_export_anki_title">Anki ଡେକ୍ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ</string>
     <string name="settings_export_anki_section">flashcards.apkg ଡେକ୍</string>
     <string name="settings_export_anki_body">ସକ୍ରିୟ କାର୍ଡ, ଅନ୍ତର୍ଭୁକ୍ତ ଟ୍ୟାଗ୍ ଓ ସନ୍ଦର୍ଭିତ ମିଡିଆକୁ ନୂଆ Anki କାର୍ଡ ଭାବେ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ।</string>
@@ -553,7 +553,7 @@
     <string name="settings_export_anki_include_study_progress_body">ପୁନରାବୃତ୍ତିର ସମୟସୂଚୀ ଓ ଇତିହାସ ରପ୍ତାନି କରେ।</string>
     <string name="settings_export_anki_save">flashcards.apkg ସେଭ୍ କରନ୍ତୁ</string>
     <string name="settings_export_anki_share">flashcards.apkg ସେୟାର୍ କରନ୍ତୁ</string>
-    <string name="settings_export_package_summary">Nibomo ZIP ପ୍ୟାକେଜ୍ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="settings_export_package_summary">xcarbon ZIP ପ୍ୟାକେଜ୍ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ</string>
     <string name="settings_export_dismiss_error">ତ୍ରୁଟି ସନ୍ଦେଶ ବନ୍ଦ କରନ୍ତୁ</string>
     <string name="settings_export_package_section">flashcards.zip ପ୍ୟାକେଜ୍</string>
     <string name="settings_export_package_body">ସକ୍ରିୟ କାର୍ଡ, ଅନ୍ତର୍ଭୁକ୍ତ ଟ୍ୟାଗ୍ ଓ ସନ୍ଦର୍ଭିତ ମିଡିଆକୁ ଅନ୍ୟ ଡିଭାଇସ୍‌ରେ ବ୍ୟବହାର କରିହେବା ଭଳି ଏକ ZIP ପ୍ୟାକେଜ୍‌ରେ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ।</string>
@@ -588,21 +588,21 @@
     <string name="settings_export_package_include_tag">%1$s ଯୋଡ଼ନ୍ତୁ</string>
     <string name="settings_export_package_generated_import_tag_not_included">ଇମ୍ପୋର୍ଟ ବେଳେ ଆପେଆପେ ତିଆରି ହୋଇଥିବା ଟ୍ୟାଗ୍ ଏକ୍ସପୋର୍ଟ ପ୍ୟାକେଜ୍‌ରେ ରହେ ନାହିଁ।</string>
 
-    <string name="settings_import_nibomo_title">Nibomoରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="settings_import_nibomo_title">xcarbonରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
     <string name="settings_import_advanced">ଉନ୍ନତ ସେଟିଂସ୍</string>
     <string name="settings_import_picker_unavailable">ଏହି ଡିଭାଇସ୍‌ରେ ଫାଇଲ୍ ବାଛିବା ସୁବିଧା ନାହିଁ।</string>
-    <string name="settings_import_single_file_required">ଥରକେ ଗୋଟିଏ Nibomo ZIP ଫାଇଲ୍ ବାଛନ୍ତୁ।</string>
+    <string name="settings_import_single_file_required">ଥରକେ ଗୋଟିଏ xcarbon ZIP ଫାଇଲ୍ ବାଛନ୍ତୁ।</string>
     <string name="settings_import_cards_button">କାର୍ଡ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
     <string name="settings_import_tag_imported_cards">ଇମ୍ପୋର୍ଟ ହୋଇଥିବା କାର୍ଡରେ ଟ୍ୟାଗ୍ ଲଗାନ୍ତୁ</string>
     <string name="settings_import_package_section">ପ୍ୟାକେଜ୍</string>
-    <string name="settings_import_package_body">ଇମ୍ପୋର୍ଟ ଆଗରୁ ପୂର୍ବଦୃଶ୍ୟ ଦେଖିବାକୁ ଏକ Nibomo ZIP ପ୍ୟାକେଜ୍ ବାଛନ୍ତୁ।</string>
+    <string name="settings_import_package_body">ଇମ୍ପୋର୍ଟ ଆଗରୁ ପୂର୍ବଦୃଶ୍ୟ ଦେଖିବାକୁ ଏକ xcarbon ZIP ପ୍ୟାକେଜ୍ ବାଛନ୍ତୁ।</string>
     <string name="settings_import_choose_package">ZIP ପ୍ୟାକେଜ୍ ବାଛନ୍ତୁ</string>
     <string name="settings_import_previewing">ପୂର୍ବଦୃଶ୍ୟ ଲୋଡ୍ ହେଉଛି…</string>
     <string name="settings_import_importing">ଇମ୍ପୋର୍ଟ ହେଉଛି…</string>
     <string name="settings_import_dismiss_error">ତ୍ରୁଟି ସନ୍ଦେଶ ବନ୍ଦ କରନ୍ତୁ</string>
     <string name="settings_import_cloud_required">ଏହି ସଂସ୍କରଣରେ ମିଡିଆ ZIP ଇମ୍ପୋର୍ଟ ପାଇଁ ଯୋଡ଼ା କ୍ଲାଉଡ୍ ୱର୍କସ୍ପେସ୍ ଦରକାର।</string>
     <string name="settings_import_workspace_unavailable">ୱର୍କସ୍ପେସ୍ ଉପଲବ୍ଧ ନାହିଁ। ଏବେର ୱର୍କସ୍ପେସ୍ ପୁଣି ଲୋଡ୍ କରି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
-    <string name="settings_import_invalid_file">ଏକ Nibomo ZIP ପ୍ୟାକେଜ୍ ବାଛନ୍ତୁ।</string>
+    <string name="settings_import_invalid_file">ଏକ xcarbon ZIP ପ୍ୟାକେଜ୍ ବାଛନ୍ତୁ।</string>
     <string name="settings_import_file_too_large">ସର୍ବାଧିକ %1$d MBର ଏକ ZIP ପ୍ୟାକେଜ୍ ବାଛନ୍ତୁ।</string>
     <string name="settings_import_file_empty">ବଛାଯାଇଥିବା ZIP ପ୍ୟାକେଜ୍ ଖାଲି ଅଛି।</string>
     <string name="settings_import_file_name_unavailable">ବଛାଯାଇଥିବା ପ୍ୟାକେଜ୍ ଫାଇଲ୍‌ର ନାମ ମିଳୁନାହିଁ।</string>
@@ -678,18 +678,18 @@
     <string name="settings_sign_in_verify_transport_failed">ଏବେ କୋଡ୍ ଯାଞ୍ଚ କରିହେଲା ନାହିଁ। ସଂଯୋଗ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
     <string name="settings_sign_in_verify_failed">କୋଡ୍ ଯାଞ୍ଚ କରିହେଲା ନାହିଁ।</string>
     <string name="settings_cloud_recovery_gate_guest_session_missing_title">ଅତିଥି ସେସନ୍ ଫେରାଇବା ଦରକାର</string>
-    <string name="settings_cloud_recovery_gate_guest_session_missing_body">ଏହି ଡିଭାଇସ୍‌ରେ ଅତିଥି ସେସନ୍ ଫେରାଇ ହେଲା ନାହିଁ। ଡିଭାଇସ୍‌ରେ ଆପଣଙ୍କ ଡାଟା ଅଛି। ଏହାକୁ ଫେରାଇଥିବା ୱର୍କସ୍ପେସ୍‌ରେ ସେଭ୍ କରିବାକୁ ଇମେଲ୍ ଦ୍ୱାରା ସାଇନ୍ ଇନ୍ କରନ୍ତୁ ବା ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା Nibomo ଡାଟା ଲିଭାଇ ନୂଆରୁ ଆରମ୍ଭ କରନ୍ତୁ।</string>
+    <string name="settings_cloud_recovery_gate_guest_session_missing_body">ଏହି ଡିଭାଇସ୍‌ରେ ଅତିଥି ସେସନ୍ ଫେରାଇ ହେଲା ନାହିଁ। ଡିଭାଇସ୍‌ରେ ଆପଣଙ୍କ ଡାଟା ଅଛି। ଏହାକୁ ଫେରାଇଥିବା ୱର୍କସ୍ପେସ୍‌ରେ ସେଭ୍ କରିବାକୁ ଇମେଲ୍ ଦ୍ୱାରା ସାଇନ୍ ଇନ୍ କରନ୍ତୁ ବା ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା xcarbon ଡାଟା ଲିଭାଇ ନୂଆରୁ ଆରମ୍ଭ କରନ୍ତୁ।</string>
     <string name="settings_cloud_recovery_gate_linked_credentials_missing_title">ପୁଣି ସଂଯୋଗ କରିବାକୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ</string>
-    <string name="settings_cloud_recovery_gate_linked_credentials_missing_body">ଏହି ଡିଭାଇସ୍‌ରେ ସୁରକ୍ଷିତ ସାଇନ୍ ଇନ୍ ପ୍ରମାଣ ମିଳୁନାହିଁ। ଆପଣଙ୍କ Nibomo ଡାଟା ଏହି ଡିଭାଇସ୍‌ରେ ରହିଛି। ଡାଟା ପୁଣି ଯୋଡ଼ିବାକୁ ଯେଉଁ କ୍ଲାଉଡ୍ ଆକାଉଣ୍ଟ ଆଗରୁ ଏହି ଡିଭାଇସ୍‌ରେ ଯୋଡ଼ା ଥିଲା, ସେଥିରେ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ। ନୂଆରୁ ଆରମ୍ଭ କରିବାକୁ ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା Nibomo ଡାଟା ଲିଭାନ୍ତୁ।</string>
+    <string name="settings_cloud_recovery_gate_linked_credentials_missing_body">ଏହି ଡିଭାଇସ୍‌ରେ ସୁରକ୍ଷିତ ସାଇନ୍ ଇନ୍ ପ୍ରମାଣ ମିଳୁନାହିଁ। ଆପଣଙ୍କ xcarbon ଡାଟା ଏହି ଡିଭାଇସ୍‌ରେ ରହିଛି। ଡାଟା ପୁଣି ଯୋଡ଼ିବାକୁ ଯେଉଁ କ୍ଲାଉଡ୍ ଆକାଉଣ୍ଟ ଆଗରୁ ଏହି ଡିଭାଇସ୍‌ରେ ଯୋଡ଼ା ଥିଲା, ସେଥିରେ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ। ନୂଆରୁ ଆରମ୍ଭ କରିବାକୁ ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା xcarbon ଡାଟା ଲିଭାନ୍ତୁ।</string>
     <string name="settings_cloud_recovery_gate_invalid_stored_state_title">କ୍ଲାଉଡ୍ ଡାଟା ଫେରାଇବାର ସୂଚନା ବୈଧ ନୁହେଁ</string>
-    <string name="settings_cloud_recovery_gate_invalid_stored_state_body">ଏହି ଡିଭାଇସ୍‌ରେ କ୍ଲାଉଡ୍ ଡାଟା ଫେରାଇବାର ସୂଚନା ବୈଧ ନୁହେଁ। ସୁରକ୍ଷା ପାଇଁ ଆପ୍‌ର ସାଧାରଣ ବ୍ୟବହାର ବନ୍ଦ ଅଛି। ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା Nibomo ଡାଟା ଲିଭାଇ ନୂଆରୁ ଆରମ୍ଭ କରନ୍ତୁ, ବା ଡାଟା ଫେରିବା ସମ୍ଭବ ହେଲେ ସାଇନ୍ ଇନ୍ କରି ଦେଖନ୍ତୁ।</string>
+    <string name="settings_cloud_recovery_gate_invalid_stored_state_body">ଏହି ଡିଭାଇସ୍‌ରେ କ୍ଲାଉଡ୍ ଡାଟା ଫେରାଇବାର ସୂଚନା ବୈଧ ନୁହେଁ। ସୁରକ୍ଷା ପାଇଁ ଆପ୍‌ର ସାଧାରଣ ବ୍ୟବହାର ବନ୍ଦ ଅଛି। ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା xcarbon ଡାଟା ଲିଭାଇ ନୂଆରୁ ଆରମ୍ଭ କରନ୍ତୁ, ବା ଡାଟା ଫେରିବା ସମ୍ଭବ ହେଲେ ସାଇନ୍ ଇନ୍ କରି ଦେଖନ୍ତୁ।</string>
     <string name="settings_cloud_recovery_gate_sign_in_button">ସାଇନ୍ ଇନ୍ କରି ଡାଟା ଫେରାନ୍ତୁ</string>
-    <string name="settings_cloud_recovery_gate_erase_button">ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା Nibomo ଡାଟା ଲିଭାଇ ନୂଆରୁ ଆରମ୍ଭ କରନ୍ତୁ</string>
-    <string name="settings_cloud_recovery_gate_erase_dialog_title">ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା Nibomo ଡାଟା ଲିଭାଇବେ କି?</string>
+    <string name="settings_cloud_recovery_gate_erase_button">ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା xcarbon ଡାଟା ଲିଭାଇ ନୂଆରୁ ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="settings_cloud_recovery_gate_erase_dialog_title">ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା xcarbon ଡାଟା ଲିଭାଇବେ କି?</string>
     <string name="settings_cloud_recovery_gate_erase_dialog_body">ଏହା ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା କାର୍ଡ ଓ ୱର୍କସ୍ପେସ୍ ଡିଲିଟ୍ କରିବ। କ୍ଲାଉଡ୍ ଡାଟା ବଦଳିବ ନାହିଁ ଓ ସର୍ଭର୍‌କୁ କୌଣସି ଅନୁରୋଧ ଯିବ ନାହିଁ।</string>
     <string name="settings_cloud_recovery_gate_erasing">ଲିଭାଯାଉଛି…</string>
-    <string name="settings_cloud_recovery_gate_erase_failed">ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା Nibomo ଡାଟା ଲିଭାଇହେଲା ନାହିଁ।</string>
-    <string name="settings_cloud_recovery_gate_invalid_recovery_sign_in_failed">ଏହି ଡିଭାଇସ୍‌ରେ କ୍ଲାଉଡ୍ ଡାଟା ଫେରାଇବାର ସୂଚନା ବୈଧ ନୁହେଁ। ସାଇନ୍ ଇନ୍ ଦ୍ୱାରା ଡାଟା ଫେରିଲା ନାହିଁ। ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା Nibomo ଡାଟା ଲିଭାଇ ନୂଆରୁ ଆରମ୍ଭ କରନ୍ତୁ, ବା ଡାଟା ଫେରିବା ସମ୍ଭବ ହେଲେ ପୁଣି ସାଇନ୍ ଇନ୍ କରି ଦେଖନ୍ତୁ।</string>
+    <string name="settings_cloud_recovery_gate_erase_failed">ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା xcarbon ଡାଟା ଲିଭାଇହେଲା ନାହିଁ।</string>
+    <string name="settings_cloud_recovery_gate_invalid_recovery_sign_in_failed">ଏହି ଡିଭାଇସ୍‌ରେ କ୍ଲାଉଡ୍ ଡାଟା ଫେରାଇବାର ସୂଚନା ବୈଧ ନୁହେଁ। ସାଇନ୍ ଇନ୍ ଦ୍ୱାରା ଡାଟା ଫେରିଲା ନାହିଁ। ଏହି ଡିଭାଇସ୍‌ରେ ଥିବା xcarbon ଡାଟା ଲିଭାଇ ନୂଆରୁ ଆରମ୍ଭ କରନ୍ତୁ, ବା ଡାଟା ଫେରିବା ସମ୍ଭବ ହେଲେ ପୁଣି ସାଇନ୍ ଇନ୍ କରି ଦେଖନ୍ତୁ।</string>
     <string name="settings_post_auth_title">କ୍ଲାଉଡ୍ ସିଙ୍କ୍</string>
     <string name="settings_post_auth_prepare_title">%1$s ପ୍ରସ୍ତୁତ ହେଉଛି…</string>
     <string name="settings_post_auth_prepare_guest_title">ଅତିଥି AIକୁ %1$sକୁ ବଦଳାଇବା ପାଇଁ ପ୍ରସ୍ତୁତି ଚାଲିଛି…</string>
@@ -728,7 +728,7 @@
 
     <string name="settings_legal_title">ଆଇନଗତ ସୂଚନା</string>
     <string name="settings_legal_privacy_title">ଗୋପନୀୟତା ନୀତି</string>
-    <string name="settings_legal_privacy_summary">Nibomo କିପରି ଡାଟା ବ୍ୟବହାର କରେ ପଢ଼ନ୍ତୁ।</string>
+    <string name="settings_legal_privacy_summary">xcarbon କିପରି ଡାଟା ବ୍ୟବହାର କରେ ପଢ଼ନ୍ତୁ।</string>
     <string name="settings_legal_terms_title">ସେବାର ସର୍ତ୍ତାବଳୀ</string>
     <string name="settings_legal_terms_summary">ହୋଷ୍ଟ କରାଯାଇଥିବା ସେବାର ସର୍ତ୍ତ ପଢ଼ନ୍ତୁ।</string>
     <string name="settings_support_title">ସହାୟତା</string>

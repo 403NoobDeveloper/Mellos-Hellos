@@ -159,14 +159,14 @@
         <item quantity="other">ଏହି ମାସରେ %dଟି AI ମେସେଜ୍ ବାକି</item>
     </plurals>
     <string name="ai_alert_microphone_title">ମାଇକ୍ରୋଫୋନ୍ ପାଇଁ ଅନୁମତି ଦରକାର</string>
-    <string name="ai_alert_microphone_message">Nibomo ପାଇଁ ମାଇକ୍ରୋଫୋନ୍ ଅନୁମତି ବନ୍ଦ ଅଛି। ଅନୁମତି ଦେବାକୁ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
+    <string name="ai_alert_microphone_message">xcarbon ପାଇଁ ମାଇକ୍ରୋଫୋନ୍ ଅନୁମତି ବନ୍ଦ ଅଛି। ଅନୁମତି ଦେବାକୁ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
     <string name="ai_alert_error_title">ତ୍ରୁଟି</string>
     <string name="ai_alert_camera_title">କ୍ୟାମେରା ପାଇଁ ଅନୁମତି ଦରକାର</string>
     <string name="ai_alert_photos_title">ଫଟୋ ପାଇଁ ଅନୁମତି ଦରକାର</string>
     <string name="ai_alert_files_title">ଫାଇଲ୍ ପାଇଁ ଅନୁମତି ଦରକାର</string>
-    <string name="ai_alert_camera_message">Nibomo ପାଇଁ କ୍ୟାମେରା ଅନୁମତି ବନ୍ଦ ଅଛି। ଅନୁମତି ଦେବାକୁ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
-    <string name="ai_alert_photos_message">Nibomo ପାଇଁ ଫଟୋ ଅନୁମତି ବନ୍ଦ ଅଛି। ଅନୁମତି ଦେବାକୁ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
-    <string name="ai_alert_files_message">Nibomo ପାଇଁ ଫାଇଲ୍ ଅନୁମତି ବନ୍ଦ ଅଛି। ଅନୁମତି ଦେବାକୁ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
+    <string name="ai_alert_camera_message">xcarbon ପାଇଁ କ୍ୟାମେରା ଅନୁମତି ବନ୍ଦ ଅଛି। ଅନୁମତି ଦେବାକୁ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
+    <string name="ai_alert_photos_message">xcarbon ପାଇଁ ଫଟୋ ଅନୁମତି ବନ୍ଦ ଅଛି। ଅନୁମତି ଦେବାକୁ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
+    <string name="ai_alert_files_message">xcarbon ପାଇଁ ଫାଇଲ୍ ଅନୁମତି ବନ୍ଦ ଅଛି। ଅନୁମତି ଦେବାକୁ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ।</string>
     <string name="ai_dictation_requesting_permission">ମାଇକ୍ରୋଫୋନ୍ ଅନୁମତି ମଗାଯାଉଛି…</string>
     <string name="ai_dictation_recording">ଅଡିଓ ରେକର୍ଡ ହେଉଛି…</string>
     <string name="ai_dictation_transcribing">ଅଡିଓରୁ ଲେଖା ତିଆରି ହେଉଛି…</string>

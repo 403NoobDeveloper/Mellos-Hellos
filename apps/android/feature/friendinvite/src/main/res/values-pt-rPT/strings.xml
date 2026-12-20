@@ -7,7 +7,7 @@
     <string name="friend_invite_create_button">Criar ligação</string>
     <string name="friend_invite_cancel_button">Cancelar</string>
     <string name="friend_invite_share_title">Envie esta ligação ao seu amigo</string>
-    <string name="friend_invite_share_text">Abra este convite do Nibomo, crie uma conta ou inicie sessão, e vamos poder ver-nos na aplicação:\n\n%1$s</string>
+    <string name="friend_invite_share_text">Abra este convite do xcarbon, crie uma conta ou inicie sessão, e vamos poder ver-nos na aplicação:\n\n%1$s</string>
     <string name="friend_invite_display_name_empty">Introduza um nome.</string>
     <string name="friend_invite_display_name_too_long">Use até 30 caracteres.</string>
     <string name="friend_invite_display_name_control_character">Remova as quebras de linha e os caracteres de controlo.</string>

@@ -15,8 +15,8 @@
     <string name="review_options_practice_settings">ଅଭ୍ୟାସ ସେଟିଂସ୍</string>
     <string name="review_all_cards">ସବୁ କାର୍ଡ</string>
     <string name="review_notification_prompt_title">ଠିକ୍ ସମୟରେ କାର୍ଡ ଅଭ୍ୟାସ କରନ୍ତୁ</string>
-    <string name="review_notification_prompt_body">Nibomo ଏହି ଡିଭାଇସ୍‌ରେ ୱର୍କସ୍ପେସ୍ ଅଭ୍ୟାସ ଓ ଅଭ୍ୟାସ ଧାରା ପାଇଁ ସ୍ମରଣ ପଠାଇପାରେ। ସେଗୁଡ଼ିକ ପାଇବାକୁ Android ନୋଟିଫିକେସନ୍ ଅନୁମତି ଦିଅନ୍ତୁ। ଏଥିରେ କୌଣସି ପ୍ରଚାର ମେସେଜ୍ ଆସିବ ନାହିଁ।</string>
-    <string name="review_notification_fallback_front_text">Nibomoରେ ଆପଣଙ୍କ ଅଭ୍ୟାସ ଜାରି ରଖନ୍ତୁ।</string>
+    <string name="review_notification_prompt_body">xcarbon ଏହି ଡିଭାଇସ୍‌ରେ ୱର୍କସ୍ପେସ୍ ଅଭ୍ୟାସ ଓ ଅଭ୍ୟାସ ଧାରା ପାଇଁ ସ୍ମରଣ ପଠାଇପାରେ। ସେଗୁଡ଼ିକ ପାଇବାକୁ Android ନୋଟିଫିକେସନ୍ ଅନୁମତି ଦିଅନ୍ତୁ। ଏଥିରେ କୌଣସି ପ୍ରଚାର ମେସେଜ୍ ଆସିବ ନାହିଁ।</string>
+    <string name="review_notification_fallback_front_text">xcarbonରେ ଆପଣଙ୍କ ଅଭ୍ୟାସ ଜାରି ରଖନ୍ତୁ।</string>
     <string name="review_strict_reminder_body_4h">ଆଜି ଅଭ୍ୟାସ ଧାରା ବଜାୟ ରଖନ୍ତୁ। ମଧ୍ୟରାତ୍ରି ଆଗରୁ ଅଭ୍ୟାସ କରନ୍ତୁ। ୪ ଘଣ୍ଟା ବାକି।</string>
     <string name="review_strict_reminder_body_3h">ଆଜି ଅଭ୍ୟାସ ଧାରା ବଜାୟ ରଖନ୍ତୁ। ମଧ୍ୟରାତ୍ରି ଆଗରୁ ଅଭ୍ୟାସ କରନ୍ତୁ। ୩ ଘଣ୍ଟା ବାକି।</string>
     <string name="review_strict_reminder_body_2h">ଆଜି ଅଭ୍ୟାସ ଧାରା ବଜାୟ ରଖନ୍ତୁ। ମଧ୍ୟରାତ୍ରି ଆଗରୁ ଅଭ୍ୟାସ କରନ୍ତୁ। ୨ ଘଣ୍ଟା ବାକି।</string>

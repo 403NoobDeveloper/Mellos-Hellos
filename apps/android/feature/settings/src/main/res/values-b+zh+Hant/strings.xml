@@ -44,8 +44,8 @@
     <string name="settings_share_app_summary">傳送 iOS、Android 和網頁版的連結</string>
     <string name="settings_review_in_google_play_title">在 Google Play 評論</string>
     <string name="settings_share_private_feedback_title">提供私人意見</string>
-    <string name="settings_share_app_chooser_title">分享 Nibomo</string>
-    <string name="settings_share_app_text">用 Nibomo 學習。你可以在 iOS、Android 和網頁版使用自己的卡片。</string>
+    <string name="settings_share_app_chooser_title">分享 xcarbon</string>
+    <string name="settings_share_app_text">用 xcarbon 學習。你可以在 iOS、Android 和網頁版使用自己的卡片。</string>
     <string name="settings_root_test_title">測試</string>
     <string name="settings_root_test_summary">3 個項目</string>
     <string name="settings_review_reminders_title">通知</string>
@@ -68,7 +68,7 @@
     <string name="settings_app_icon_launcher_note">離開應用程式後，啟動器可能需要一點時間才會顯示新圖示。如果你曾將圖示放在主畫面，可能需要重新加入。</string>
     <string name="settings_own_openai_key_title">你的 OpenAI 金鑰</string>
     <string name="settings_own_openai_key_toggle_title">使用自己的 OpenAI 金鑰</string>
-    <string name="settings_own_openai_key_toggle_body">使用自己的金鑰時，AI 對話、語音輸入和卡片圖片生成會使用你的 OpenAI 帳號，不受 Nibomo 方案的每月額度限制。啟用金鑰後，回覆建議會關閉。金鑰會保留在此裝置上，只會隨 AI 請求傳送，我們的伺服器不會儲存金鑰。請在 iOS、Android 和網頁版分別輸入。</string>
+    <string name="settings_own_openai_key_toggle_body">使用自己的金鑰時，AI 對話、語音輸入和卡片圖片生成會使用你的 OpenAI 帳號，不受 xcarbon 方案的每月額度限制。啟用金鑰後，回覆建議會關閉。金鑰會保留在此裝置上，只會隨 AI 請求傳送，我們的伺服器不會儲存金鑰。請在 iOS、Android 和網頁版分別輸入。</string>
     <string name="settings_own_openai_key_field_label">OpenAI API 金鑰</string>
     <plurals name="settings_own_openai_key_month_messages">
         <item quantity="other">本月使用自己的金鑰傳送了 %d 則訊息</item>
@@ -128,10 +128,10 @@
     <string name="settings_subscription_manage_body">開啟 Google Play，即可變更或取消訂閱。</string>
     <string name="settings_language_title">語言</string>
     <string name="settings_language_summary">Android 系統和個別應用程式的語言設定</string>
-    <string name="settings_language_body">開啟 Nibomo 在 Android 上的語言設定。若要變更此裝置上所有應用程式的語言，請前往 Android 的「設定」&gt;「系統」&gt;「語言」。</string>
+    <string name="settings_language_body">開啟 xcarbon 在 Android 上的語言設定。若要變更此裝置上所有應用程式的語言，請前往 Android 的「設定」&gt;「系統」&gt;「語言」。</string>
     <string name="settings_language_supported_languages_title">支援的語言</string>
     <string name="settings_language_open_android_settings">開啟應用程式語言設定</string>
-    <string name="settings_language_device_body">在此 Android 版本上，Nibomo 使用裝置的語言。變更後會套用至裝置上的所有應用程式。</string>
+    <string name="settings_language_device_body">在此 Android 版本上，xcarbon 使用裝置的語言。變更後會套用至裝置上的所有應用程式。</string>
     <string name="settings_language_open_device_settings">開啟語言設定</string>
     <string name="settings_later_title">稍後</string>
     <string name="settings_later_summary">設定輕觸「稍後」後，卡片隔多久再次出現</string>
@@ -149,7 +149,7 @@
     <string name="settings_device_diagnostics_title">裝置</string>
     <string name="settings_reset_study_progress_title">重設學習進度</string>
     <string name="settings_delete_current_workspace_title">刪除目前的工作區</string>
-    <string name="settings_feedback_screen_body">歡迎提供想法、回報問題，或簡單寫下如何讓 Nibomo 更好用。</string>
+    <string name="settings_feedback_screen_body">歡迎提供想法、回報問題，或簡單寫下如何讓 xcarbon 更好用。</string>
     <string name="settings_feedback_open_form_button">開啟意見表單</string>
     <string name="settings_labeled_value">%1$s：%2$s</string>
     <string name="settings_test_mode_enabled_message">已啟用測試版。</string>
@@ -321,7 +321,7 @@
     <string name="settings_account_status_sync_blocked_body">若要重新連線，請先登出再重新登入。登出會移除此裝置上的本機資料，包括尚未同步的變更。</string>
     <string name="settings_account_status_sign_in_button">登入或註冊</string>
     <string name="settings_account_status_sync_now_button">立即同步</string>
-    <string name="settings_account_status_logout_dialog_title">要登出並清除此裝置上的 Nibomo 資料嗎？</string>
+    <string name="settings_account_status_logout_dialog_title">要登出並清除此裝置上的 xcarbon 資料嗎？</string>
     <string name="settings_account_status_logout_dialog_body">登出會移除此裝置上的工作區和卡片。已同步的資料仍保留在雲端，尚未同步的變更可能會遺失。</string>
     <string name="settings_account_status_logout_failed">登出失敗。</string>
     <string name="settings_account_status_sync_failed">雲端同步失敗。</string>
@@ -409,10 +409,10 @@
     <string name="settings_notifications_permission_title">權限</string>
     <string name="settings_notifications_allow_button">允許通知</string>
     <string name="settings_notifications_permission_guidance_allowed">Android 可以傳送已啟用的學習提醒。</string>
-    <string name="settings_notifications_permission_guidance_request">請允許 Nibomo 傳送通知，才能收到學習提醒。</string>
-    <string name="settings_notifications_permission_guidance_blocked">Android 已禁止 Nibomo 傳送通知。請開啟應用程式設定，再次允許通知。</string>
+    <string name="settings_notifications_permission_guidance_request">請允許 xcarbon 傳送通知，才能收到學習提醒。</string>
+    <string name="settings_notifications_permission_guidance_blocked">Android 已禁止 xcarbon 傳送通知。請開啟應用程式設定，再次允許通知。</string>
     <string name="settings_notifications_strict_reminders_title">連續複習提醒</string>
-    <string name="settings_notifications_strict_reminders_body">如果你今天還沒複習，Nibomo 會在午夜前 4 小時、3 小時和 2 小時提醒你，幫你延續複習紀錄。</string>
+    <string name="settings_notifications_strict_reminders_body">如果你今天還沒複習，xcarbon 會在午夜前 4 小時、3 小時和 2 小時提醒你，幫你延續複習紀錄。</string>
     <string name="settings_notifications_reminders_title">啟用通知</string>
     <string name="settings_notifications_reminders_body">開啟或關閉所有學習通知。</string>
     <string name="settings_notifications_show_app_icon_badge_title">顯示應用程式圖示徽章</string>
@@ -540,7 +540,7 @@
     <string name="settings_scheduler_steps_invalid_empty">「%1$s」不得留空。</string>
     <string name="settings_scheduler_steps_invalid_positive">「%1$s」必須填入正整數。</string>
 
-    <string name="settings_export_title">匯出 Nibomo 套件</string>
+    <string name="settings_export_title">匯出 xcarbon 套件</string>
     <string name="settings_export_anki_title">匯出 Anki 牌組</string>
     <string name="settings_export_anki_section">flashcards.apkg 牌組</string>
     <string name="settings_export_anki_body">將使用中的卡片、已包含的標籤和引用的媒體匯出為新的 Anki 卡片。</string>
@@ -550,7 +550,7 @@
     <string name="settings_export_anki_include_study_progress_body">匯出複習排程和複習記錄。</string>
     <string name="settings_export_anki_save">儲存 flashcards.apkg</string>
     <string name="settings_export_anki_share">分享 flashcards.apkg</string>
-    <string name="settings_export_package_summary">匯出 Nibomo ZIP 套件</string>
+    <string name="settings_export_package_summary">匯出 xcarbon ZIP 套件</string>
     <string name="settings_export_dismiss_error">關閉錯誤訊息</string>
     <string name="settings_export_package_section">flashcards.zip 套件</string>
     <string name="settings_export_package_body">將使用中的卡片、已包含的標籤和引用的媒體匯出為可攜式 ZIP 套件。</string>
@@ -585,21 +585,21 @@
     <string name="settings_export_package_include_tag">包含「%1$s」</string>
     <string name="settings_export_package_generated_import_tag_not_included">匯出的套件不會包含匯入時自動產生的標籤。</string>
 
-    <string name="settings_import_nibomo_title">從 Nibomo 匯入</string>
+    <string name="settings_import_nibomo_title">從 xcarbon 匯入</string>
     <string name="settings_import_advanced">進階</string>
     <string name="settings_import_picker_unavailable">這部裝置無法使用檔案選擇工具。</string>
-    <string name="settings_import_single_file_required">每次只能選擇一個 Nibomo ZIP 檔案。</string>
+    <string name="settings_import_single_file_required">每次只能選擇一個 xcarbon ZIP 檔案。</string>
     <string name="settings_import_cards_button">匯入卡片</string>
     <string name="settings_import_tag_imported_cards">為匯入的卡片加上標籤</string>
     <string name="settings_import_package_section">套件</string>
-    <string name="settings_import_package_body">選取可攜式 Nibomo ZIP 套件，在匯入前預覽。</string>
+    <string name="settings_import_package_body">選取可攜式 xcarbon ZIP 套件，在匯入前預覽。</string>
     <string name="settings_import_choose_package">選擇 ZIP 套件</string>
     <string name="settings_import_previewing">正在預覽…</string>
     <string name="settings_import_importing">正在匯入…</string>
     <string name="settings_import_dismiss_error">關閉錯誤訊息</string>
     <string name="settings_import_cloud_required">此版本需要已連結的雲端工作區，才能匯入含媒體的 ZIP 套件。</string>
     <string name="settings_import_workspace_unavailable">工作區無法使用。請重新載入目前的工作區後再試一次。</string>
-    <string name="settings_import_invalid_file">請選擇 Nibomo ZIP 套件。</string>
+    <string name="settings_import_invalid_file">請選擇 xcarbon ZIP 套件。</string>
     <string name="settings_import_file_too_large">請選擇不超過 %1$d MB 的 ZIP 套件。</string>
     <string name="settings_import_file_empty">所選 ZIP 套件是空的。</string>
     <string name="settings_import_file_name_unavailable">無法取得所選套件的檔案名稱。</string>
@@ -725,7 +725,7 @@
 
     <string name="settings_legal_title">法律資訊</string>
     <string name="settings_legal_privacy_title">隱私權政策</string>
-    <string name="settings_legal_privacy_summary">了解 Nibomo 如何處理資料。</string>
+    <string name="settings_legal_privacy_summary">了解 xcarbon 如何處理資料。</string>
     <string name="settings_legal_terms_title">服務條款</string>
     <string name="settings_legal_terms_summary">閱讀代管服務的使用條款。</string>
     <string name="settings_support_title">支援</string>
@@ -825,7 +825,7 @@
     <string name="settings_methods_fresh">這項操作未完成，或驗證已失效。請重新整理登入方式，並重新完成所有驗證。請勿沿用先前的驗證資料。</string>
     <string name="settings_methods_last_usable">解除連結前，請保留另一個有效的登入方式，或保留一個已驗證、未使用轉寄服務的復原電子郵件地址。伺服器會檢查剩餘可用的登入方式。</string>
     <string name="settings_methods_changed">此登入方式已變更。請重新整理登入方式並重新驗證。</string>
-    <string name="settings_methods_conflict">這個登入服務帳號已連結到另一個 Nibomo 帳號。請改用該服務的另一個帳號重新開始。</string>
+    <string name="settings_methods_conflict">這個登入服務帳號已連結到另一個 xcarbon 帳號。請改用該服務的另一個帳號重新開始。</string>
     <string name="settings_methods_demo">示範帳號無法管理登入方式。請使用自己的帳號登入。</string>
     <string name="settings_connection_begin">連結另一個現有帳號</string>
     <string name="settings_connection_suggestion">登入已完成。你可以先查看剛驗證的另一個帳號，再決定是否連結。確認後才會連結。</string>

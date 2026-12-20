@@ -1,15 +1,15 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Nibomo 學習卡</string>
+    <string name="app_name">xcarbon 學習卡</string>
     <string name="top_level_review">複習</string>
     <string name="top_level_ai">AI</string>
     <string name="top_level_progress">進度</string>
     <string name="top_level_library">資料庫</string>
     <string name="top_level_settings">設定</string>
     <string name="startup_error_title">啟動失敗</string>
-    <string name="startup_error_message">Nibomo 無法完成啟動。請重試。如果客服需要，請開啟技術詳細資料。</string>
+    <string name="startup_error_message">xcarbon 無法完成啟動。請重試。如果客服需要，請開啟技術詳細資料。</string>
     <string name="startup_error_retry">重新啟動</string>
     <string name="technical_error_dialog_default_title">發生錯誤</string>
-    <string name="technical_error_dialog_default_message">應用程式發生技術錯誤。你可以繼續使用 Nibomo，客服可能會請你提供下方的詳細資料。</string>
+    <string name="technical_error_dialog_default_message">應用程式發生技術錯誤。你可以繼續使用 xcarbon，客服可能會請你提供下方的詳細資料。</string>
     <string name="technical_error_dialog_show_details">顯示技術詳細資料</string>
     <string name="technical_error_dialog_hide_details">隱藏技術詳細資料</string>
     <string name="technical_error_dialog_close">關閉</string>
@@ -22,8 +22,8 @@
     <string name="guest_sign_in_after_review_prompt_body">使用電子郵件登入，就能保留這些卡片和複習進度。</string>
     <string name="guest_sign_in_after_review_prompt_sign_in">登入</string>
     <string name="guest_sign_in_after_review_prompt_later">稍後</string>
-    <string name="feedback_prompt_title">對 Nibomo 有什麼建議？</string>
-    <string name="feedback_prompt_body">歡迎分享如何讓應用程式更好用。Nibomo 的開發者 %1$s 會親自閱讀每則訊息。</string>
+    <string name="feedback_prompt_title">對 xcarbon 有什麼建議？</string>
+    <string name="feedback_prompt_body">歡迎分享如何讓應用程式更好用。xcarbon 的開發者 %1$s 會親自閱讀每則訊息。</string>
     <string name="feedback_prompt_message_label">在這裡寫下你的想法</string>
     <string name="feedback_prompt_send">傳送</string>
     <string name="feedback_prompt_cancel">取消</string>
@@ -37,7 +37,7 @@
     <!-- Question shown on the front of the onboarding demo flashcard seeded for a new install. -->
     <string name="demo_card_front">哪款應用程式最適合用來學習？</string>
     <!-- First paragraph on the back of the onboarding demo flashcard. The placeholder is the product name. -->
-    <string name="demo_card_back_1">就是你正在使用的 <xliff:g id="app_name" example="Nibomo">%1$s</xliff:g>。這裡的每張學習卡都是正面出題、背面揭曉答案。</string>
+    <string name="demo_card_back_1">就是你正在使用的 <xliff:g id="app_name" example="xcarbon">%1$s</xliff:g>。這裡的每張學習卡都是正面出題、背面揭曉答案。</string>
     <!-- Second paragraph on the back of the onboarding demo flashcard. -->
     <string name="demo_card_back_2">告訴內建的 AI 聊天助理一個主題，它就會幫你製作一組卡片。</string>
     <!-- Third paragraph on the back of the onboarding demo flashcard. The placeholder is the review rating button label. -->
@@ -179,7 +179,7 @@
     <string name="premium_styles_active">購買驗證完成。你現在可以永久使用所有樣式。</string>
     <string name="premium_no_purchases_to_restore">找不到這個 Google Play 帳號的購買紀錄。</string>
     <string name="premium_purchase_offer_changed">方案內容已變更。請重新載入，確認價格後再購買。</string>
-    <string name="premium_purchase_account_changed">你已切換 Nibomo 帳號。請切回原本的帳號，或在這個帳號恢復購買項目。</string>
+    <string name="premium_purchase_account_changed">你已切換 xcarbon 帳號。請切回原本的帳號，或在這個帳號恢復購買項目。</string>
     <string name="premium_purchase_access_missing">這個帳號無法使用你購買的項目。請到 Google Play 查看購買紀錄，或在這裡恢復購買項目。</string>
     <string name="premium_purchase_access_unknown">購買前請先確認目前的使用權限。你仍可恢復購買項目。</string>
     <string name="premium_benefit_accent_color">自選強調色</string>
@@ -201,7 +201,7 @@
     <string name="premium_billing_verifying">正在驗證購買項目並同步方案…</string>
     <string name="premium_billing_complete">已驗證購買項目。這個帳號已啟用 Premium。</string>
     <string name="premium_store_unavailable">無法載入 Google Play 付款服務。請檢查網路連線和 Google Play 帳號後重試。</string>
-    <string name="premium_verification_failed">Nibomo 無法驗證你的購買項目。請檢查網路連線後重新驗證，無須再次購買。</string>
+    <string name="premium_verification_failed">xcarbon 無法驗證你的購買項目。請檢查網路連線後重新驗證，無須再次購買。</string>
     <string name="premium_entitlement_refresh_failed">無法確認你目前的方案。請檢查網路連線後重試。</string>
     <string name="premium_retry_plan">查看目前方案</string>
     <string name="premium_purchase_preparation_failed">無法準備購買流程。請檢查帳號、網路連線和裝置的可用儲存空間後重試。Google Play 結帳畫面尚未開啟。</string>

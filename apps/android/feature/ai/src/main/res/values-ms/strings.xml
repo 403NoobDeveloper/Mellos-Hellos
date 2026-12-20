@@ -156,14 +156,14 @@
         <item quantity="other">Baki %d mesej AI bulan ini</item>
     </plurals>
     <string name="ai_alert_microphone_title">Akses mikrofon diperlukan</string>
-    <string name="ai_alert_microphone_message">Akses mikrofon dimatikan untuk Nibomo. Buka Tetapan untuk membenarkannya.</string>
+    <string name="ai_alert_microphone_message">Akses mikrofon dimatikan untuk xcarbon. Buka Tetapan untuk membenarkannya.</string>
     <string name="ai_alert_error_title">Ralat</string>
     <string name="ai_alert_camera_title">Akses kamera diperlukan</string>
     <string name="ai_alert_photos_title">Akses foto diperlukan</string>
     <string name="ai_alert_files_title">Akses fail diperlukan</string>
-    <string name="ai_alert_camera_message">Akses kamera dimatikan untuk Nibomo. Buka Tetapan untuk membenarkannya.</string>
-    <string name="ai_alert_photos_message">Akses foto dimatikan untuk Nibomo. Buka Tetapan untuk membenarkannya.</string>
-    <string name="ai_alert_files_message">Akses fail dimatikan untuk Nibomo. Buka Tetapan untuk membenarkannya.</string>
+    <string name="ai_alert_camera_message">Akses kamera dimatikan untuk xcarbon. Buka Tetapan untuk membenarkannya.</string>
+    <string name="ai_alert_photos_message">Akses foto dimatikan untuk xcarbon. Buka Tetapan untuk membenarkannya.</string>
+    <string name="ai_alert_files_message">Akses fail dimatikan untuk xcarbon. Buka Tetapan untuk membenarkannya.</string>
     <string name="ai_dictation_requesting_permission">Meminta akses mikrofon…</string>
     <string name="ai_dictation_recording">Merakam audio…</string>
     <string name="ai_dictation_transcribing">Mentranskripsikan audio…</string>

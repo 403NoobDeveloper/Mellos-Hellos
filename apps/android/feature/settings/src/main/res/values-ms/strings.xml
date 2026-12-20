@@ -44,8 +44,8 @@
     <string name="settings_share_app_summary">Hantar pautan aplikasi iOS, Android dan web</string>
     <string name="settings_review_in_google_play_title">Beri ulasan di Google Play</string>
     <string name="settings_share_private_feedback_title">Kongsi maklum balas peribadi</string>
-    <string name="settings_share_app_chooser_title">Kongsi Nibomo</string>
-    <string name="settings_share_app_text">Belajar dengan Nibomo. Kad anda boleh diakses pada iOS, Android dan web.</string>
+    <string name="settings_share_app_chooser_title">Kongsi xcarbon</string>
+    <string name="settings_share_app_text">Belajar dengan xcarbon. Kad anda boleh diakses pada iOS, Android dan web.</string>
     <string name="settings_root_test_title">Ujian</string>
     <string name="settings_root_test_summary">3 item</string>
     <string name="settings_review_reminders_title">Pemberitahuan</string>
@@ -128,10 +128,10 @@
     <string name="settings_subscription_manage_body">Membuka Google Play, tempat anda boleh menukar atau membatalkan langganan.</string>
     <string name="settings_language_title">Bahasa</string>
     <string name="settings_language_summary">Tetapan bahasa sistem dan bahasa khusus aplikasi Android</string>
-    <string name="settings_language_body">Ini membuka tetapan bahasa Android untuk Nibomo. Untuk menukar bahasa semua aplikasi pada peranti ini, pergi ke Tetapan Android &gt; Sistem &gt; Bahasa.</string>
+    <string name="settings_language_body">Ini membuka tetapan bahasa Android untuk xcarbon. Untuk menukar bahasa semua aplikasi pada peranti ini, pergi ke Tetapan Android &gt; Sistem &gt; Bahasa.</string>
     <string name="settings_language_supported_languages_title">Bahasa yang disokong</string>
     <string name="settings_language_open_android_settings">Buka tetapan bahasa aplikasi</string>
-    <string name="settings_language_device_body">Pada versi Android ini, Nibomo menggunakan bahasa peranti anda. Menukarnya akan menukar bahasa bagi semua aplikasi pada peranti ini.</string>
+    <string name="settings_language_device_body">Pada versi Android ini, xcarbon menggunakan bahasa peranti anda. Menukarnya akan menukar bahasa bagi semua aplikasi pada peranti ini.</string>
     <string name="settings_language_open_device_settings">Buka tetapan bahasa</string>
     <string name="settings_later_title">Kemudian</string>
     <string name="settings_later_summary">Pilih bila kad muncul semula selepas anda mengetik Kemudian</string>
@@ -149,7 +149,7 @@
     <string name="settings_device_diagnostics_title">Peranti</string>
     <string name="settings_reset_study_progress_title">Tetapkan semula kemajuan belajar</string>
     <string name="settings_delete_current_workspace_title">Padam ruang kerja semasa</string>
-    <string name="settings_feedback_screen_body">Hantar idea, laporan pepijat atau nota ringkas tentang cara untuk menambah baik Nibomo.</string>
+    <string name="settings_feedback_screen_body">Hantar idea, laporan pepijat atau nota ringkas tentang cara untuk menambah baik xcarbon.</string>
     <string name="settings_feedback_open_form_button">Buka borang maklum balas</string>
     <string name="settings_labeled_value">%1$s: %2$s</string>
     <string name="settings_test_mode_enabled_message">Versi ujian dihidupkan.</string>
@@ -321,7 +321,7 @@
     <string name="settings_account_status_sync_blocked_body">Untuk menyambung semula, log keluar dan log masuk semula. Log keluar akan membuang data setempat daripada peranti ini, termasuk perubahan yang belum disegerakkan.</string>
     <string name="settings_account_status_sign_in_button">Log masuk atau daftar</string>
     <string name="settings_account_status_sync_now_button">Segerakkan sekarang</string>
-    <string name="settings_account_status_logout_dialog_title">Log keluar dan padam data Nibomo daripada peranti ini?</string>
+    <string name="settings_account_status_logout_dialog_title">Log keluar dan padam data xcarbon daripada peranti ini?</string>
     <string name="settings_account_status_logout_dialog_body">Apabila anda log keluar, ruang kerja dan kad akan dipadamkan daripada peranti ini. Data yang telah disegerakkan kekal dalam awan. Perubahan yang belum disegerakkan mungkin hilang.</string>
     <string name="settings_account_status_logout_failed">Log keluar gagal.</string>
     <string name="settings_account_status_sync_failed">Penyegerakan awan gagal.</string>
@@ -412,7 +412,7 @@
     <string name="settings_notifications_permission_guidance_request">Benarkan pemberitahuan Android untuk menerima peringatan belajar.</string>
     <string name="settings_notifications_permission_guidance_blocked">Android menyekat peringatan belajar. Buka tetapan aplikasi untuk membenarkan pemberitahuan semula.</string>
     <string name="settings_notifications_strict_reminders_title">Peringatan hari berturut-turut</string>
-    <string name="settings_notifications_strict_reminders_body">Jika anda belum mengulang kaji hari ini, Nibomo akan mengingatkan anda 4, 3 dan 2 jam sebelum tengah malam supaya anda dapat mengekalkan rekod hari berturut-turut.</string>
+    <string name="settings_notifications_strict_reminders_body">Jika anda belum mengulang kaji hari ini, xcarbon akan mengingatkan anda 4, 3 dan 2 jam sebelum tengah malam supaya anda dapat mengekalkan rekod hari berturut-turut.</string>
     <string name="settings_notifications_reminders_title">Hidupkan pemberitahuan</string>
     <string name="settings_notifications_reminders_body">Hidupkan atau matikan semua pemberitahuan belajar.</string>
     <string name="settings_notifications_show_app_icon_badge_title">Tunjukkan lencana ikon aplikasi</string>
@@ -540,7 +540,7 @@
     <string name="settings_scheduler_steps_invalid_empty">%1$s tidak boleh kosong.</string>
     <string name="settings_scheduler_steps_invalid_positive">%1$s mesti mengandungi integer positif.</string>
 
-    <string name="settings_export_title">Eksport pakej Nibomo</string>
+    <string name="settings_export_title">Eksport pakej xcarbon</string>
     <string name="settings_export_anki_title">Eksport dek Anki</string>
     <string name="settings_export_anki_section">Dek flashcards.apkg</string>
     <string name="settings_export_anki_body">Eksport kad aktif, tag yang disertakan dan media yang dirujuk sebagai kad Anki baharu.</string>
@@ -550,7 +550,7 @@
     <string name="settings_export_anki_include_study_progress_body">Mengeksport jadual dan sejarah ulang kaji.</string>
     <string name="settings_export_anki_save">Simpan flashcards.apkg</string>
     <string name="settings_export_anki_share">Kongsi flashcards.apkg</string>
-    <string name="settings_export_package_summary">Eksport pakej ZIP Nibomo</string>
+    <string name="settings_export_package_summary">Eksport pakej ZIP xcarbon</string>
     <string name="settings_export_dismiss_error">Tutup mesej ralat</string>
     <string name="settings_export_package_section">Pakej flashcards.zip</string>
     <string name="settings_export_package_body">Eksport kad aktif, tag yang disertakan dan media yang dirujuk sebagai pakej ZIP mudah alih.</string>
@@ -585,21 +585,21 @@
     <string name="settings_export_package_include_tag">Sertakan %1$s</string>
     <string name="settings_export_package_generated_import_tag_not_included">Tag import yang dijana tidak disertakan dalam eksport pakej.</string>
 
-    <string name="settings_import_nibomo_title">Import daripada Nibomo</string>
+    <string name="settings_import_nibomo_title">Import daripada xcarbon</string>
     <string name="settings_import_advanced">Lanjutan</string>
     <string name="settings_import_picker_unavailable">Pemilih fail tidak tersedia pada peranti ini.</string>
-    <string name="settings_import_single_file_required">Pilih satu fail ZIP Nibomo pada satu masa.</string>
+    <string name="settings_import_single_file_required">Pilih satu fail ZIP xcarbon pada satu masa.</string>
     <string name="settings_import_cards_button">Import kad</string>
     <string name="settings_import_tag_imported_cards">Tambah tag pada kad yang diimport</string>
     <string name="settings_import_package_section">Pakej</string>
-    <string name="settings_import_package_body">Pilih pakej ZIP Nibomo untuk dipratonton sebelum mengimport.</string>
+    <string name="settings_import_package_body">Pilih pakej ZIP xcarbon untuk dipratonton sebelum mengimport.</string>
     <string name="settings_import_choose_package">Pilih pakej ZIP</string>
     <string name="settings_import_previewing">Memuatkan pratonton…</string>
     <string name="settings_import_importing">Mengimport…</string>
     <string name="settings_import_dismiss_error">Tutup mesej ralat</string>
     <string name="settings_import_cloud_required">Dalam versi ini, import ZIP media memerlukan ruang kerja awan yang dipautkan.</string>
     <string name="settings_import_workspace_unavailable">Ruang kerja tidak tersedia. Muat semula ruang kerja semasa dan cuba lagi.</string>
-    <string name="settings_import_invalid_file">Pilih pakej ZIP Nibomo.</string>
+    <string name="settings_import_invalid_file">Pilih pakej ZIP xcarbon.</string>
     <string name="settings_import_file_too_large">Pilih pakej ZIP bersaiz maksimum %1$d MB.</string>
     <string name="settings_import_file_empty">Pakej ZIP yang dipilih kosong.</string>
     <string name="settings_import_file_name_unavailable">Nama fail pakej yang dipilih tidak tersedia.</string>
@@ -725,7 +725,7 @@
 
     <string name="settings_legal_title">Perundangan</string>
     <string name="settings_legal_privacy_title">Dasar Privasi</string>
-    <string name="settings_legal_privacy_summary">Ketahui cara Nibomo mengendalikan data.</string>
+    <string name="settings_legal_privacy_summary">Ketahui cara xcarbon mengendalikan data.</string>
     <string name="settings_legal_terms_title">Syarat Perkhidmatan</string>
     <string name="settings_legal_terms_summary">Baca syarat untuk perkhidmatan yang dihoskan.</string>
     <string name="settings_support_title">Sokongan</string>

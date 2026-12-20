@@ -12,7 +12,7 @@
     <string name="library_deck_catalog_summary">ପଢ଼ିବା ପାଇଁ ପୂର୍ବରୁ ତିଆରି ମାଗଣା ଡେକ୍।</string>
     <string name="library_import_title">ଇମ୍ପୋର୍ଟ</string>
     <string name="library_import_sources_summary">Quizlet, Anki, ଅନ୍ୟ ଆପ୍, ଆପଣଙ୍କ ଫାଇଲ୍</string>
-    <string name="library_import_nibomo_title">Nibomoରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="library_import_nibomo_title">xcarbonରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
     <string name="library_import_other_apps_section_title">ଅନ୍ୟ ଆପ୍‌ରୁ</string>
     <string name="library_import_your_files_section_title">ଆପଣଙ୍କ ଫାଇଲ୍</string>
     <string name="library_import_brand_title">%1$sରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ</string>
@@ -55,7 +55,7 @@
     <string name="library_transfer_section_title">ଡାଟା ସ୍ଥାନାନ୍ତର</string>
     <string name="library_export_title">ଏକ୍ସପୋର୍ଟ</string>
     <string name="library_export_summary">କାର୍ଡଗୁଡ଼ିକୁ ଏକ ଫାଇଲ୍‌ରେ ସେଭ୍ କରନ୍ତୁ।</string>
-    <string name="library_export_nibomo_title">Nibomo ପ୍ୟାକେଜ୍ (.zip)</string>
+    <string name="library_export_nibomo_title">xcarbon ପ୍ୟାକେଜ୍ (.zip)</string>
     <string name="library_export_anki_title">Anki ଡେକ୍ (.apkg)</string>
     <string name="catalog_back_content_description">ପଛକୁ</string>
     <string name="catalog_search_placeholder">ଡେକ୍ ଖୋଜନ୍ତୁ</string>

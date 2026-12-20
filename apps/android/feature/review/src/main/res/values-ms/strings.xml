@@ -15,8 +15,8 @@
     <string name="review_options_practice_settings">Tetapan Latihan</string>
     <string name="review_all_cards">Semua kad</string>
     <string name="review_notification_prompt_title">Jangan terlepas ulang kaji</string>
-    <string name="review_notification_prompt_body">Nibomo boleh menghantar peringatan ulang kaji ruang kerja dan peringatan untuk mengekalkan rekod hari berturut-turut pada peranti ini. Benarkan pemberitahuan Android untuk menerimanya. Pemberitahuan ini tidak mengandungi mesej pemasaran.</string>
-    <string name="review_notification_fallback_front_text">Teruskan sesi belajar anda dalam Nibomo.</string>
+    <string name="review_notification_prompt_body">xcarbon boleh menghantar peringatan ulang kaji ruang kerja dan peringatan untuk mengekalkan rekod hari berturut-turut pada peranti ini. Benarkan pemberitahuan Android untuk menerimanya. Pemberitahuan ini tidak mengandungi mesej pemasaran.</string>
+    <string name="review_notification_fallback_front_text">Teruskan sesi belajar anda dalam xcarbon.</string>
     <string name="review_strict_reminder_body_4h">Kekalkan rekod hari berturut-turut anda. Ulang kaji sebelum tengah malam. Tinggal 4 jam.</string>
     <string name="review_strict_reminder_body_3h">Kekalkan rekod hari berturut-turut anda. Ulang kaji sebelum tengah malam. Tinggal 3 jam.</string>
     <string name="review_strict_reminder_body_2h">Kekalkan rekod hari berturut-turut anda. Ulang kaji sebelum tengah malam. Tinggal 2 jam.</string>

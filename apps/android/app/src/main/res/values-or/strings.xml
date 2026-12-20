@@ -1,15 +1,15 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Nibomo ଫ୍ଲାସ୍‌କାର୍ଡ</string>
+    <string name="app_name">xcarbon ଫ୍ଲାସ୍‌କାର୍ଡ</string>
     <string name="top_level_review">ପୁନରାବୃତ୍ତି</string>
     <string name="top_level_ai">AI</string>
     <string name="top_level_progress">ପ୍ରଗତି</string>
     <string name="top_level_library">ଲାଇବ୍ରେରି</string>
     <string name="top_level_settings">ସେଟିଂସ୍</string>
     <string name="startup_error_title">ଆପ୍ ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ</string>
-    <string name="startup_error_message">Nibomo ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ, କିମ୍ବା ସହାୟତା ଦଳ ମାଗିଲେ ବୈଷୟିକ ବିବରଣୀ ଖୋଲନ୍ତୁ।</string>
+    <string name="startup_error_message">xcarbon ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ, କିମ୍ବା ସହାୟତା ଦଳ ମାଗିଲେ ବୈଷୟିକ ବିବରଣୀ ଖୋଲନ୍ତୁ।</string>
     <string name="startup_error_retry">ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ</string>
     <string name="technical_error_dialog_default_title">କିଛି ଭୁଲ ହୋଇଛି</string>
-    <string name="technical_error_dialog_default_message">ଆପ୍‌ରେ ଏକ ବୈଷୟିକ ତ୍ରୁଟି ହୋଇଛି। ଆପଣ Nibomo ବ୍ୟବହାର ଜାରି ରଖିପାରିବେ। ସହାୟତା ଦଳ ନିମ୍ନରେ ଥିବା ବିବରଣୀ ମାଗିପାରେ।</string>
+    <string name="technical_error_dialog_default_message">ଆପ୍‌ରେ ଏକ ବୈଷୟିକ ତ୍ରୁଟି ହୋଇଛି। ଆପଣ xcarbon ବ୍ୟବହାର ଜାରି ରଖିପାରିବେ। ସହାୟତା ଦଳ ନିମ୍ନରେ ଥିବା ବିବରଣୀ ମାଗିପାରେ।</string>
     <string name="technical_error_dialog_show_details">ବୈଷୟିକ ବିବରଣୀ ଦେଖାନ୍ତୁ</string>
     <string name="technical_error_dialog_hide_details">ବୈଷୟିକ ବିବରଣୀ ଲୁଚାନ୍ତୁ</string>
     <string name="technical_error_dialog_close">ବନ୍ଦ କରନ୍ତୁ</string>
@@ -22,8 +22,8 @@
     <string name="guest_sign_in_after_review_prompt_body">ଏହି କାର୍ଡ ଓ ଅଭ୍ୟାସର ପ୍ରଗତି ସୁରକ୍ଷିତ ରଖିବା ପାଇଁ ଇମେଲ୍ ଦ୍ୱାରା ସାଇନ୍ ଇନ୍ କରନ୍ତୁ।</string>
     <string name="guest_sign_in_after_review_prompt_sign_in">ସାଇନ୍ ଇନ୍ କରନ୍ତୁ</string>
     <string name="guest_sign_in_after_review_prompt_later">ପରେ</string>
-    <string name="feedback_prompt_title">Nibomo ପାଇଁ କିଛି ପରାମର୍ଶ ଅଛି କି?</string>
-    <string name="feedback_prompt_body">ଆପ୍‌କୁ ଆହୁରି ଭଲ କରିବା ପାଇଁ ଆପଣଙ୍କ ପରାମର୍ଶ ଦିଅନ୍ତୁ। Nibomo ନିର୍ମାତା %1$s ନିଜେ ପ୍ରତ୍ୟେକ ମେସେଜ୍ ପଢ଼ନ୍ତି।</string>
+    <string name="feedback_prompt_title">xcarbon ପାଇଁ କିଛି ପରାମର୍ଶ ଅଛି କି?</string>
+    <string name="feedback_prompt_body">ଆପ୍‌କୁ ଆହୁରି ଭଲ କରିବା ପାଇଁ ଆପଣଙ୍କ ପରାମର୍ଶ ଦିଅନ୍ତୁ। xcarbon ନିର୍ମାତା %1$s ନିଜେ ପ୍ରତ୍ୟେକ ମେସେଜ୍ ପଢ଼ନ୍ତି।</string>
     <string name="feedback_prompt_message_label">ଏଠାରେ ଆପଣଙ୍କ ପରାମର୍ଶ ଲେଖନ୍ତୁ</string>
     <string name="feedback_prompt_send">ପଠାନ୍ତୁ</string>
     <string name="feedback_prompt_cancel">ବାତିଲ କରନ୍ତୁ</string>
@@ -38,7 +38,7 @@
     <!-- Question shown on the front of the onboarding demo flashcard seeded for a new install. -->
     <string name="demo_card_front">ପଢ଼ିବା ପାଇଁ ସବୁଠାରୁ ଭଲ ଆପ୍ କେଉଁଟି?</string>
     <!-- First paragraph on the back of the onboarding demo flashcard. The placeholder is the product name. -->
-    <string name="demo_card_back_1"><xliff:g id="app_name" example="Nibomo">%1$s</xliff:g> — ଆପଣ ଏବେ ଯେଉଁ ଆପ୍‌ଟି ଦେଖୁଛନ୍ତି। ଏଠାରେ ପ୍ରତ୍ୟେକଟି ଏକ ଫ୍ଲାସ୍‌କାର୍ଡ। ଆଗ ପଟେ ପ୍ରଶ୍ନ ଓ ପଛ ପଟେ ଉତ୍ତର ଥାଏ।</string>
+    <string name="demo_card_back_1"><xliff:g id="app_name" example="xcarbon">%1$s</xliff:g> — ଆପଣ ଏବେ ଯେଉଁ ଆପ୍‌ଟି ଦେଖୁଛନ୍ତି। ଏଠାରେ ପ୍ରତ୍ୟେକଟି ଏକ ଫ୍ଲାସ୍‌କାର୍ଡ। ଆଗ ପଟେ ପ୍ରଶ୍ନ ଓ ପଛ ପଟେ ଉତ୍ତର ଥାଏ।</string>
     <!-- Second paragraph on the back of the onboarding demo flashcard. -->
     <string name="demo_card_back_2">ଆପ୍‌ର AI ଚାଟ୍‌କୁ ଏକ ବିଷୟ ଦିଅନ୍ତୁ। ଏହା ଆପଣଙ୍କ ପାଇଁ ଏକ ସେଟ୍ କାର୍ଡ ତିଆରି କରିଦେବ।</string>
     <!-- Third paragraph on the back of the onboarding demo flashcard. The placeholder is the review rating button label. -->
@@ -187,7 +187,7 @@
     <string name="premium_styles_active">କିଣାକିଣି ଯାଞ୍ଚ ସରିଛି। ଏବେ ସବୁ ଷ୍ଟାଇଲ୍ ସବୁଦିନ ପାଇଁ ବ୍ୟବହାର କରିପାରିବେ।</string>
     <string name="premium_no_purchases_to_restore">ଏହି Google Play ଆକାଉଣ୍ଟରେ କିଣିଥିବା କୌଣସି ସୁବିଧା ମିଳିଲା ନାହିଁ।</string>
     <string name="premium_purchase_offer_changed">ଅଫର୍ ବଦଳିଛି। କିଣିବା ଆଗରୁ ଅଫର୍ ପୁଣି ଲୋଡ୍ କରି ମୂଲ୍ୟ ଦେଖନ୍ତୁ।</string>
-    <string name="premium_purchase_account_changed">ଆପଣଙ୍କ Nibomo ଆକାଉଣ୍ଟ ବଦଳିଛି। ପୂର୍ବ ଆକାଉଣ୍ଟକୁ ଫେରନ୍ତୁ କିମ୍ବା କିଣିଥିବା ସୁବିଧା ଏହି ଆକାଉଣ୍ଟରେ ଫେରାଇ ଆଣନ୍ତୁ।</string>
+    <string name="premium_purchase_account_changed">ଆପଣଙ୍କ xcarbon ଆକାଉଣ୍ଟ ବଦଳିଛି। ପୂର୍ବ ଆକାଉଣ୍ଟକୁ ଫେରନ୍ତୁ କିମ୍ବା କିଣିଥିବା ସୁବିଧା ଏହି ଆକାଉଣ୍ଟରେ ଫେରାଇ ଆଣନ୍ତୁ।</string>
     <string name="premium_purchase_access_missing">ଆପଣ କିଣିଥିବା ସୁବିଧା ଏହି ଆକାଉଣ୍ଟରେ ମିଳୁନାହିଁ। Google Playରେ କିଣାକିଣି ଯାଞ୍ଚ କରନ୍ତୁ କିମ୍ବା ଏଠାରେ ସେହି ସୁବିଧା ଫେରାଇ ଆଣନ୍ତୁ।</string>
     <string name="premium_purchase_access_unknown">କିଣିବା ଆଗରୁ ଆପଣଙ୍କ ପାଖରେ କେଉଁ ସୁବିଧା ଅଛି ଯାଞ୍ଚ କରନ୍ତୁ। ଆଗରୁ କିଣିଥିବା ସୁବିଧା ଏବେ ମଧ୍ୟ ଫେରାଇ ଆଣିପାରିବେ।</string>
     <string name="premium_benefit_accent_color">ନିଜ ପସନ୍ଦର ଆପ୍ ରଙ୍ଗ</string>
@@ -209,7 +209,7 @@
     <string name="premium_billing_verifying">କିଣାକିଣି ଯାଞ୍ଚ ଓ ପ୍ଲାନ୍ ସିଙ୍କ୍ ହେଉଛି…</string>
     <string name="premium_billing_complete">ଆପଣଙ୍କ କିଣାକିଣି ଯାଞ୍ଚ ହୋଇଛି। ଏହି ଆକାଉଣ୍ଟରେ ପ୍ରିମିୟମ୍ ସକ୍ରିୟ ଅଛି।</string>
     <string name="premium_store_unavailable">Google Play ବିଲିଂ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ। ସଂଯୋଗ ଓ Google Play ଆକାଉଣ୍ଟ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
-    <string name="premium_verification_failed">Nibomoରେ ଆପଣଙ୍କ କିଣାକିଣି ଯାଞ୍ଚ ହୋଇପାରିଲା ନାହିଁ। ସଂଯୋଗ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ପୁଣି କିଣିବା ଦରକାର ନାହିଁ।</string>
+    <string name="premium_verification_failed">xcarbonରେ ଆପଣଙ୍କ କିଣାକିଣି ଯାଞ୍ଚ ହୋଇପାରିଲା ନାହିଁ। ସଂଯୋଗ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ପୁଣି କିଣିବା ଦରକାର ନାହିଁ।</string>
     <string name="premium_entitlement_refresh_failed">ଆପଣଙ୍କ ଏବେର ପ୍ଲାନ୍ ଯାଞ୍ଚ ହୋଇପାରିଲା ନାହିଁ। ସଂଯୋଗ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
     <string name="premium_retry_plan">ଏବେର ପ୍ଲାନ୍ ଯାଞ୍ଚ କରନ୍ତୁ</string>
     <string name="premium_purchase_preparation_failed">କିଣାକିଣି ଆରମ୍ଭ କରିହେଲା ନାହିଁ। ଆକାଉଣ୍ଟ, ସଂଯୋଗ ଓ ଡିଭାଇସ୍‌ର ଖାଲି ଜାଗା ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। Google Play ପେମେଣ୍ଟ ସ୍କ୍ରିନ୍ ଖୋଲିନାହିଁ।</string>

@@ -15,8 +15,8 @@
     <string name="review_options_practice_settings">Definições de «Praticar»</string>
     <string name="review_all_cards">Todos os cartões</string>
     <string name="review_notification_prompt_title">Mantenha as revisões em dia</string>
-    <string name="review_notification_prompt_body">O Nibomo pode enviar lembretes de revisão do espaço de trabalho e da sequência neste dispositivo. Permita as notificações do Android para os receber. Estas notificações nunca incluem mensagens de marketing.</string>
-    <string name="review_notification_fallback_front_text">Continue a estudar no Nibomo.</string>
+    <string name="review_notification_prompt_body">O xcarbon pode enviar lembretes de revisão do espaço de trabalho e da sequência neste dispositivo. Permita as notificações do Android para os receber. Estas notificações nunca incluem mensagens de marketing.</string>
+    <string name="review_notification_fallback_front_text">Continue a estudar no xcarbon.</string>
     <string name="review_strict_reminder_body_4h">Mantenha a sequência hoje. Reveja antes da meia-noite. Faltam 4 horas.</string>
     <string name="review_strict_reminder_body_3h">Mantenha a sequência hoje. Reveja antes da meia-noite. Faltam 3 horas.</string>
     <string name="review_strict_reminder_body_2h">Mantenha a sequência hoje. Reveja antes da meia-noite. Faltam 2 horas.</string>

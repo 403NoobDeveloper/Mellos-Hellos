@@ -91,8 +91,8 @@
     <string name="settings_share_app_summary">Send the iOS, Android, and web app link</string>
     <string name="settings_review_in_google_play_title">Review in Google Play</string>
     <string name="settings_share_private_feedback_title">Share private feedback</string>
-    <string name="settings_share_app_chooser_title">Share Nibomo</string>
-    <string name="settings_share_app_text">Study with Nibomo. Your cards stay available across iOS, Android, and the web.</string>
+    <string name="settings_share_app_chooser_title">Share xcarbon</string>
+    <string name="settings_share_app_text">Study with xcarbon. Your cards stay available across iOS, Android, and the web.</string>
     <string name="settings_root_test_title">Test</string>
     <string name="settings_root_test_summary">3 items</string>
     <string name="settings_review_reminders_title">Notifications</string>
@@ -178,10 +178,10 @@
     <string name="settings_subscription_manage_body">Opens Google Play, where you can change or cancel your subscription.</string>
     <string name="settings_language_title">Language</string>
     <string name="settings_language_summary">Android system and per-app language settings</string>
-    <string name="settings_language_body">This opens Android\'s language setting for Nibomo. To change every app on this device, use Android Settings > System > Languages.</string>
+    <string name="settings_language_body">This opens Android\'s language setting for xcarbon. To change every app on this device, use Android Settings > System > Languages.</string>
     <string name="settings_language_supported_languages_title">Supported languages</string>
     <string name="settings_language_open_android_settings">Open app language settings</string>
-    <string name="settings_language_device_body">On this Android version, Nibomo uses your device language. Changing it applies to every app on this device.</string>
+    <string name="settings_language_device_body">On this Android version, xcarbon uses your device language. Changing it applies to every app on this device.</string>
     <string name="settings_language_open_device_settings">Open language settings</string>
     <string name="settings_later_title">Later</string>
     <string name="settings_later_summary">Choose when cards return after you tap Later</string>
@@ -200,7 +200,7 @@
     <string name="settings_device_diagnostics_title">Device</string>
     <string name="settings_reset_study_progress_title">Reset study progress</string>
     <string name="settings_delete_current_workspace_title">Delete current workspace</string>
-    <string name="settings_feedback_screen_body">Send an idea, bug report, or rough note about what would make Nibomo better.</string>
+    <string name="settings_feedback_screen_body">Send an idea, bug report, or rough note about what would make xcarbon better.</string>
     <string name="settings_feedback_open_form_button">Open feedback form</string>
     <string name="settings_labeled_value">%1$s: %2$s</string>
     <string name="settings_test_mode_enabled_message">Test version enabled.</string>
@@ -372,7 +372,7 @@
     <string name="settings_account_status_sync_blocked_body">To reconnect, log out and sign in again. Logging out removes local data from this device, including changes that haven’t synced.</string>
     <string name="settings_account_status_sign_in_button">Sign in or sign up</string>
     <string name="settings_account_status_sync_now_button">Sync now</string>
-    <string name="settings_account_status_logout_dialog_title">Log out and clear Nibomo data from this device?</string>
+    <string name="settings_account_status_logout_dialog_title">Log out and clear xcarbon data from this device?</string>
     <string name="settings_account_status_logout_dialog_body">Logging out removes workspaces and cards from this device. Synced data stays in the cloud. Unsynced changes may be lost.</string>
     <string name="settings_account_status_logout_failed">Logout failed.</string>
     <string name="settings_account_status_sync_failed">Cloud sync failed.</string>
@@ -463,7 +463,7 @@
     <string name="settings_notifications_permission_guidance_request">Allow Android notifications to deliver study reminders.</string>
     <string name="settings_notifications_permission_guidance_blocked">Android is blocking study reminders. Open app settings to allow notifications again.</string>
     <string name="settings_notifications_strict_reminders_title">Streak reminders</string>
-    <string name="settings_notifications_strict_reminders_body">If you have not reviewed today, Nibomo reminds you 4, 3, and 2 hours before midnight so you can keep your streak.</string>
+    <string name="settings_notifications_strict_reminders_body">If you have not reviewed today, xcarbon reminds you 4, 3, and 2 hours before midnight so you can keep your streak.</string>
     <string name="settings_notifications_reminders_title">Enable notifications</string>
     <string name="settings_notifications_reminders_body">Turn all study notifications on or off.</string>
     <string name="settings_notifications_show_app_icon_badge_title">Show app icon badge</string>
@@ -591,7 +591,7 @@
     <string name="settings_scheduler_steps_invalid_empty">%1$s must not be empty.</string>
     <string name="settings_scheduler_steps_invalid_positive">%1$s must contain positive integers.</string>
 
-    <string name="settings_export_title">Export Nibomo package</string>
+    <string name="settings_export_title">Export xcarbon package</string>
     <string name="settings_export_anki_title">Export Anki deck</string>
     <string name="settings_export_anki_section">flashcards.apkg deck</string>
     <string name="settings_export_anki_body">Export active cards, included tags, and referenced media as new Anki cards.</string>
@@ -601,7 +601,7 @@
     <string name="settings_export_anki_include_study_progress_body">Exports the review schedule and review history.</string>
     <string name="settings_export_anki_save">Save flashcards.apkg</string>
     <string name="settings_export_anki_share">Share flashcards.apkg</string>
-    <string name="settings_export_package_summary">Export a Nibomo ZIP package</string>
+    <string name="settings_export_package_summary">Export a xcarbon ZIP package</string>
     <string name="settings_export_dismiss_error">Dismiss error</string>
     <string name="settings_export_package_section">flashcards.zip package</string>
     <string name="settings_export_package_body">Export active cards, included tags, and referenced media as a portable ZIP package.</string>
@@ -636,12 +636,12 @@
     <string name="settings_export_package_include_tag">Include %1$s</string>
     <string name="settings_export_package_generated_import_tag_not_included">Generated import tags are not included in package exports.</string>
 
-    <string name="settings_import_nibomo_title">Import from Nibomo</string>
+    <string name="settings_import_nibomo_title">Import from xcarbon</string>
     <string name="settings_import_advanced">Advanced</string>
     <string name="settings_import_picker_unavailable">No file picker is available on this device.</string>
-    <string name="settings_import_single_file_required">Choose one Nibomo ZIP file at a time.</string>
+    <string name="settings_import_single_file_required">Choose one xcarbon ZIP file at a time.</string>
     <string name="settings_import_package_section">Package</string>
-    <string name="settings_import_package_body">Choose a portable Nibomo ZIP package to preview before importing.</string>
+    <string name="settings_import_package_body">Choose a portable xcarbon ZIP package to preview before importing.</string>
     <string name="settings_import_choose_package">Choose ZIP package</string>
     <string name="settings_import_previewing">Previewing...</string>
     <string name="settings_import_importing">Importing...</string>
@@ -649,7 +649,7 @@
     <string name="settings_import_dismiss_error">Dismiss error</string>
     <string name="settings_import_cloud_required">Media ZIP import requires a linked cloud workspace in this version.</string>
     <string name="settings_import_workspace_unavailable">Workspace is unavailable. Reload the current workspace and try again.</string>
-    <string name="settings_import_invalid_file">Choose a Nibomo ZIP package.</string>
+    <string name="settings_import_invalid_file">Choose a xcarbon ZIP package.</string>
     <string name="settings_import_file_too_large">Choose a ZIP package up to %1$d MB.</string>
     <string name="settings_import_file_empty">The selected ZIP package is empty.</string>
     <string name="settings_import_file_name_unavailable">The selected package file name is unavailable.</string>
@@ -777,7 +777,7 @@
 
     <string name="settings_legal_title">Legal</string>
     <string name="settings_legal_privacy_title">Privacy Policy</string>
-    <string name="settings_legal_privacy_summary">Read how Nibomo handles data.</string>
+    <string name="settings_legal_privacy_summary">Read how xcarbon handles data.</string>
     <string name="settings_legal_terms_title">Terms of Service</string>
     <string name="settings_legal_terms_summary">Read the terms for the hosted service.</string>
     <string name="settings_support_title">Support</string>

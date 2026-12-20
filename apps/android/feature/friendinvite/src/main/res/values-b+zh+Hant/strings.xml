@@ -7,7 +7,7 @@
     <string name="friend_invite_create_button">建立連結</string>
     <string name="friend_invite_cancel_button">取消</string>
     <string name="friend_invite_share_title">將此連結傳給好友</string>
-    <string name="friend_invite_share_text">開啟這個 Nibomo 邀請連結，登入或註冊後，我們就能在應用程式裡看到彼此：\n\n%1$s</string>
+    <string name="friend_invite_share_text">開啟這個 xcarbon 邀請連結，登入或註冊後，我們就能在應用程式裡看到彼此：\n\n%1$s</string>
     <string name="friend_invite_display_name_empty">請輸入名稱。</string>
     <string name="friend_invite_display_name_too_long">請輸入不超過 30 個字元的名稱。</string>
     <string name="friend_invite_display_name_control_character">請移除換行與控制字元。</string>

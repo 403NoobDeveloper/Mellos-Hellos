@@ -12,7 +12,7 @@
     <string name="library_deck_catalog_summary">免費牌組，選好就能開始學習。</string>
     <string name="library_import_title">匯入</string>
     <string name="library_import_sources_summary">Quizlet、Anki、其他 App、你的檔案</string>
-    <string name="library_import_nibomo_title">從 Nibomo 匯入</string>
+    <string name="library_import_nibomo_title">從 xcarbon 匯入</string>
     <string name="library_import_other_apps_section_title">來自其他 App</string>
     <string name="library_import_your_files_section_title">你的檔案</string>
     <string name="library_import_brand_title">從 %1$s 匯入</string>
@@ -55,7 +55,7 @@
     <string name="library_transfer_section_title">資料傳輸</string>
     <string name="library_export_title">匯出</string>
     <string name="library_export_summary">將卡片儲存到檔案。</string>
-    <string name="library_export_nibomo_title">Nibomo 套件 (.zip)</string>
+    <string name="library_export_nibomo_title">xcarbon 套件 (.zip)</string>
     <string name="library_export_anki_title">Anki 牌組 (.apkg)</string>
     <string name="catalog_back_content_description">返回</string>
     <string name="catalog_search_placeholder">搜尋牌組</string>

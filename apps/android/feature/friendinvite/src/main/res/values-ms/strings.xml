@@ -7,7 +7,7 @@
     <string name="friend_invite_create_button">Buat pautan</string>
     <string name="friend_invite_cancel_button">Batal</string>
     <string name="friend_invite_share_title">Hantar pautan ini kepada rakan anda</string>
-    <string name="friend_invite_share_text">Buka jemputan Nibomo ini, log masuk atau daftar, dan kita boleh melihat satu sama lain dalam aplikasi:\n\n%1$s</string>
+    <string name="friend_invite_share_text">Buka jemputan xcarbon ini, log masuk atau daftar, dan kita boleh melihat satu sama lain dalam aplikasi:\n\n%1$s</string>
     <string name="friend_invite_display_name_empty">Masukkan nama.</string>
     <string name="friend_invite_display_name_too_long">Gunakan maksimum 30 aksara.</string>
     <string name="friend_invite_display_name_control_character">Buang pemisah baris dan aksara kawalan.</string>

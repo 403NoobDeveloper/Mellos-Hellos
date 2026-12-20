@@ -590,7 +590,7 @@ export function getMcpServerInfo(websiteUrl: string, iconUrl: string): Implement
   return {
     name: SERVER_NAME,
     version: SERVER_VERSION,
-    title: "Nibomo Flashcards",
+    title: "xcarbon",
     websiteUrl,
     icons: [{ src: iconUrl, mimeType: "image/svg+xml", sizes: ["any"] }],
   };

@@ -15,8 +15,8 @@
     <string name="review_options_practice_settings">練習設定</string>
     <string name="review_all_cards">所有卡片</string>
     <string name="review_notification_prompt_title">別錯過複習時間</string>
-    <string name="review_notification_prompt_body">Nibomo 可以在此裝置上傳送工作區的複習提醒和連續複習提醒。請允許 Nibomo 傳送通知，才能收到這些提醒。通知不會包含行銷訊息。</string>
-    <string name="review_notification_fallback_front_text">在 Nibomo 繼續複習。</string>
+    <string name="review_notification_prompt_body">xcarbon 可以在此裝置上傳送工作區的複習提醒和連續複習提醒。請允許 xcarbon 傳送通知，才能收到這些提醒。通知不會包含行銷訊息。</string>
+    <string name="review_notification_fallback_front_text">在 xcarbon 繼續複習。</string>
     <string name="review_strict_reminder_body_4h">今天還能延續複習紀錄。請在午夜前複習，剩下 4 小時。</string>
     <string name="review_strict_reminder_body_3h">今天還能延續複習紀錄。請在午夜前複習，剩下 3 小時。</string>
     <string name="review_strict_reminder_body_2h">今天還能延續複習紀錄。請在午夜前複習，剩下 2 小時。</string>

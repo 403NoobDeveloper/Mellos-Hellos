@@ -156,14 +156,14 @@
         <item quantity="other">本月還可傳送 %d 則 AI 訊息</item>
     </plurals>
     <string name="ai_alert_microphone_title">需要麥克風使用權限</string>
-    <string name="ai_alert_microphone_message">Nibomo 的麥克風使用權限已關閉。請前往設定允許存取。</string>
+    <string name="ai_alert_microphone_message">xcarbon 的麥克風使用權限已關閉。請前往設定允許存取。</string>
     <string name="ai_alert_error_title">錯誤</string>
     <string name="ai_alert_camera_title">需要相機使用權限</string>
     <string name="ai_alert_photos_title">需要相片存取權限</string>
     <string name="ai_alert_files_title">需要檔案存取權限</string>
-    <string name="ai_alert_camera_message">Nibomo 的相機使用權限已關閉。請前往設定允許存取。</string>
-    <string name="ai_alert_photos_message">Nibomo 的相片存取權限已關閉。請前往設定允許存取。</string>
-    <string name="ai_alert_files_message">Nibomo 的檔案存取權限已關閉。請前往設定允許存取。</string>
+    <string name="ai_alert_camera_message">xcarbon 的相機使用權限已關閉。請前往設定允許存取。</string>
+    <string name="ai_alert_photos_message">xcarbon 的相片存取權限已關閉。請前往設定允許存取。</string>
+    <string name="ai_alert_files_message">xcarbon 的檔案存取權限已關閉。請前往設定允許存取。</string>
     <string name="ai_dictation_requesting_permission">正在要求麥克風使用權限…</string>
     <string name="ai_dictation_recording">錄音中…</string>
     <string name="ai_dictation_transcribing">正在將錄音轉成文字…</string>

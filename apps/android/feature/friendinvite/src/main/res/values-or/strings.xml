@@ -7,7 +7,7 @@
     <string name="friend_invite_create_button">ଲିଙ୍କ୍ ତିଆରି କରନ୍ତୁ</string>
     <string name="friend_invite_cancel_button">ବାତିଲ କରନ୍ତୁ</string>
     <string name="friend_invite_share_title">ସାଙ୍ଗଙ୍କୁ ଏହି ଲିଙ୍କ୍ ପଠାନ୍ତୁ</string>
-    <string name="friend_invite_share_text">ଏହି Nibomo ନିମନ୍ତ୍ରଣ ଖୋଲି ସାଇନ୍ ଇନ୍ କରନ୍ତୁ ବା ଆକାଉଣ୍ଟ ଖୋଲନ୍ତୁ। ତା’ପରେ ଆମେ ଆପ୍‌ରେ ପରସ୍ପରକୁ ଦେଖିପାରିବା।\n\n%1$s</string>
+    <string name="friend_invite_share_text">ଏହି xcarbon ନିମନ୍ତ୍ରଣ ଖୋଲି ସାଇନ୍ ଇନ୍ କରନ୍ତୁ ବା ଆକାଉଣ୍ଟ ଖୋଲନ୍ତୁ। ତା’ପରେ ଆମେ ଆପ୍‌ରେ ପରସ୍ପରକୁ ଦେଖିପାରିବା।\n\n%1$s</string>
     <string name="friend_invite_display_name_empty">ଏକ ନାମ ଲେଖନ୍ତୁ।</string>
     <string name="friend_invite_display_name_too_long">୩୦ ଅକ୍ଷର ଭିତରେ ଲେଖନ୍ତୁ।</string>
     <string name="friend_invite_display_name_control_character">ଧାଡ଼ି ବିଭାଜକ ଓ ନିୟନ୍ତ୍ରଣ ଅକ୍ଷର ହଟାନ୍ତୁ।</string>
