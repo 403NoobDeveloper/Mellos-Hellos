@@ -59,7 +59,7 @@ android {
 
     defaultConfig {
         // The Wearable Data Layer only connects apps that share the application id and signing key.
-        applicationId = "com.flashcardsopensourceapp.app"
+        applicationId = "com.xcarbon.app"
         // Wear OS 5.
         minSdk = 34
         targetSdk = 37

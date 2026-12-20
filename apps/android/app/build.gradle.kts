@@ -203,7 +203,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.flashcardsopensourceapp.app"
+        applicationId = "com.xcarbon.app"
         minSdk = androidMinSdk
         targetSdk = 37
         versionCode = androidVersionCode ?: 1

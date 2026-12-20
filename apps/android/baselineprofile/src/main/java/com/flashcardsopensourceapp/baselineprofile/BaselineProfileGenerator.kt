@@ -70,7 +70,7 @@ class BaselineProfileGenerator {
 
     private companion object {
         // `applicationId` of `:app`; the app declares no per-variant application id suffix.
-        const val TARGET_PACKAGE_NAME = "com.flashcardsopensourceapp.app"
+        const val TARGET_PACKAGE_NAME = "com.xcarbon.app"
         const val UI_TIMEOUT_MILLIS = 30_000L
         const val CARD_PROBE_TIMEOUT_MILLIS = 5_000L
 
